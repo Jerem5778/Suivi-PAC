@@ -1,0 +1,85 @@
+/**
+ * =====================================================================
+ *  Graphe_loi_eau_style.css - Styles de la page du graphe loi d'eau
+ *
+ *  Ce fichier CSS regroupe tous les styles de la page du graphe loi
+ *  d'eau (Graphe_loi_eau.php) : graphique sur les 2/3 de la largeur,
+ *  panneau d'analyse sur le tiers droit. Le panneau suit le flux de la
+ *  page (sans défilement interne) et
+ *  sa typographie est compactée pour limiter la hauteur de la page.
+ *
+ *  Les classes des lignes du tooltip (Tooltip_Nom_Serie, Tooltip_Ligne et
+ *  Tooltip_Valeur_Serie) sont partagées avec le graphe historique : elles
+ *  sont définies dans Global_style.css.
+ * =====================================================================
+ */
+
+/* =====================================================================
+ *  Structure de la page : graphique + panneau d'analyse
+ * ===================================================================== */
+
+.Conteneur_Loi_Eau                      { display: flex; flex-wrap: wrap; align-items: stretch; width: 100%; }
+.Colonne_Graphe_Loi_Eau                 { flex: 1 1 66%; max-width: 66%; min-width: 500px; padding: 10px; box-sizing: border-box; }
+.Colonne_Graphe_Loi_Eau #Graphe_loi_eau  { width: 100%; height: calc(100vh - var(--hauteur-entete) - 50px); min-height: 450px; }   /* Fond transparent : le thème ECharts en vigueur (pac / pac-clair, ECharts_Commun.js) habille le graphe selon le thème de la page */
+.Panneau_Loi_Eau                        { flex: 1 1 34%; max-width: 34%; min-width: 330px; margin: 10px 0; padding: 0 15px; font-size: 0.92em; box-sizing: border-box; }
+.Panneau_Loi_Eau h2                     { font-size: 1.15em; border-bottom: 1px solid var(--bordure); padding-bottom: 4px; margin: 0.6em 0 0.4em; }
+.Panneau_Loi_Eau h3                     { font-size: 1em; margin: 12px 0 0.5em; font-weight: bold; }     /* Même espace sous les titres (h3) que sous les paragraphes (p) */
+.Panneau_Loi_Eau ul                     { margin: 4px 0 8px; padding-left: 20px; }
+.Panneau_Loi_Eau li                      { margin: 1px 0; }
+.Panneau_Loi_Eau table                   { border-collapse: collapse; margin: 8px 0; }
+.Panneau_Loi_Eau th,
+.Panneau_Loi_Eau td                      { border: 1px solid var(--bordure); padding: 3px 8px; text-align: left; }
+.Panneau_Loi_Eau th                      { background-color: var(--fond-survol); }
+.Panneau_Loi_Eau .Conseil                { color: #7ed37e; }             /* Vert : loi d'eau conseillée, couleur de sa courbe */
+.Panneau_Loi_Eau .Theorique              { color: #ff8800; }             /* Orange : loi d'eau théorique, couleur de sa courbe */
+.Panneau_Loi_Eau p.Theorique,
+.Panneau_Loi_Eau p.Conseil               { font-weight: bold; }          /* Titres des sections théorique et conseillée */
+.Panneau_Loi_Eau .Alerte                 { color: #e6b800; }
+
+/* Tableau comparatif des réglages de la loi d'eau : une ligne par
+   paramètre (Pente ligne 720, Translation ligne 721), une colonne par jeu de
+   paramètres (actuels, théoriques, conseillés) — les couleurs de police des
+   valeurs théoriques (orange) et conseillées (vert) sont celles des courbes */
+.Panneau_Loi_Eau .Tableau_Reglages_Loi_Eau { font-size: 0.95em; }
+
+/* Bannières de conformité / divergence des réglages actuels de la PAC :
+   indication placée à côté des paramètres actuels, mise en évidence par un encadré
+   épais et un léger fond de la couleur du message — lisibles sur les deux thèmes */
+.Panneau_Loi_Eau .Banniere_Conformite    { font-weight: bold; font-size: 1.05em; color: #7ed37e; border: 2px solid #7ed37e; border-radius: 6px; background-color: rgba(126, 211, 126, 0.12); padding: 10px 12px; margin: 12px 0; }   /* Vert : réglages actuels = réglages recommandés */
+.Panneau_Loi_Eau .Banniere_Divergence    { font-weight: bold; font-size: 1.05em; color: #ffb84d; border: 2px solid #ffb84d; border-radius: 6px; background-color: rgba(255, 184, 77, 0.12); padding: 10px 12px; margin: 12px 0; }       /* Orange soutenu : divergence avec les réglages recommandés */
+
+/* Rappel des filtres actifs du nuage de points : la recette */
+/* courante façonne le nuage, l'analyse la mentionne toujours */
+.Panneau_Loi_Eau .Resume_Filtres         { font-size: 0.9em; color: var(--texte-discret); }
+.Panneau_Loi_Eau .Resume_Filtres li      { margin: 1px 0; }
+
+/* Passage en empilement vertical sur les écrans étroits */
+@media (max-width: 950px) {
+        .Colonne_Graphe_Loi_Eau                 { flex-basis: 100%; max-width: 100%; }
+        .Colonne_Graphe_Loi_Eau #Graphe_loi_eau  { height: 60vh; }
+        .Panneau_Loi_Eau                        { flex-basis: 100%; max-width: 100%; }
+}
+
+/* ===================================================================== */
+/*  Résumé de la recette de filtres active : affiché sur                   */
+/*  la page de paramétrage de la loi d'eau, une puce par filtre actif de   */
+/*  la recette active — couleurs de la charte (variables CSS)             */
+/* ===================================================================== */
+
+.Resume_Recette_Index {
+    font-size: 0.9em;
+    color: var(--texte-discret);
+    margin: 4px 0 10px 0;
+    padding-left: 26px;
+}
+
+.Resume_Recette_Index li {
+    margin: 1px 0;
+}
+
+/* Signalement du paramétrage manquant du répertoire des recettes :
+   création, modification, sauvegarde et activation impossibles */
+.Recettes_Non_Configurees {
+    color: var(--alerte);
+    max-width: 600px;
+}

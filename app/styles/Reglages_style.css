@@ -1,0 +1,120 @@
+/**
+ * =====================================================================
+ *  Reglages_style.css - Styles des pages de configuration de l'application
+ *  (assistant de première installation et page de réglages)
+ *
+ *  Ces deux pages partagent le même habillage : sections en fieldset,
+ *  champs label + contrôle sur deux colonnes, état de configuration des
+ *  identifiants (configuré / non configuré), liste d'erreurs de validation.
+ *
+ *  Toutes les couleurs suivent la charte commune : variables CSS de
+ *  Global_style.css, donc
+ *  identiques dans les deux thèmes (sombre et clair). Les classes communes
+ *  (Bouton, Bouton_Principal, Blocage_Journal, champs) restent définies
+ *  dans Global_style.css, la page ne définit que ses propres classes —
+ *  aucune classe CSS n'est dupliquée.
+ * ===================================================================== */
+
+/* Sections du formulaire : un fieldset par groupe de réglage (IMAP, tri
+   des mails, fichiers CSV, MySQL, OZW672, journal, recettes, identifiants),
+   rendu comme une carte de la charte */
+.Section_Reglage {
+    margin-top: 1.5em;
+    padding: 0.5em 1em 1em 1em;
+    background: var(--fond-carte);
+    border: 1px solid var(--bordure-fine);
+    border-radius: var(--rayon);
+    box-shadow: var(--ombre);
+}
+
+/* Titre de section : police nettement plus
+   grande que les champs, pour séparer visuellement les groupes */
+.Section_Reglage legend {
+    font-weight: bold;
+    font-size: 1.25em;
+    padding: 0 0.5em;
+}
+
+/* Champs : libellé à gauche, contrôle à droite (grande largeur d'entrée
+   pour les chemins de répertoires) */
+.Champ_Reglage label {
+    display: inline-block;
+    min-width: 26em;
+    vertical-align: top;
+    margin-top: 0.35em;
+}
+
+.Champ_Reglage input[type="text"],
+.Champ_Reglage input[type="password"],
+.Champ_Reglage select {
+    min-width: 24em;
+    padding: 0.25em;
+}
+
+/* Message de succès (enregistrement, restauration) */
+.Info {
+    color: var(--ok);
+    font-weight: bold;
+}
+
+/* Marqueur de champ requis */
+.Requis {
+    font-weight: bold;
+}
+
+/* Indicateur de type (répertoire) et aides de saisie */
+.Type_Champ {
+    color: var(--texte-discret);
+    font-style: italic;
+}
+
+.Aide_Champ {
+    display: block;
+    color: var(--texte-discret);
+    font-size: 0.9em;
+    margin: 0.2em 0 0.8em 26em;
+}
+
+/* Bloc identifiants / mots de passe d'une section : séparé du reste des champs par un trait discret et une
+   marge, l'aide « Identifiant ou mot de passe vide = inchangé » portant
+   la double classe Aide_Champ Aide_Identifiants */
+.Aide_Identifiants {
+    margin-top: 1.2em;
+    padding-top: 0.8em;
+    border-top: 1px solid var(--bordure-fine);
+}
+
+/* État de configuration des identifiants : « configuré / non configuré »,
+   jamais la valeur (écriture seule) */
+.Secret_Configure {
+    color: var(--ok);
+    font-weight: bold;
+    margin-right: 0.5em;
+}
+
+.Secret_Non_Configure {
+    color: var(--erreur);
+    font-weight: bold;
+    margin-right: 0.5em;
+}
+
+/* Liste des erreurs de validation ou de test : la configuration n'a pas
+   été enregistrée, les réglages en vigueur continuent de s'appliquer */
+.Liste_Erreurs {
+    color: var(--erreur);
+    border: 2px solid var(--erreur);
+    border-radius: var(--rayon);
+    background: var(--fond-carte);
+    padding: 0.5em 2em;
+}
+
+/* Barre d'actions du formulaire */
+.Actions_Formulaire {
+    margin-top: 1.5em;
+}
+
+/* Le bouton principal hérite du composant Bouton_Principal de la charte
+   (Global_style.css) : seul son dimensionnement est ajusté ici */
+button.Bouton_Principal {
+    padding: 0.5em 1.5em;
+}

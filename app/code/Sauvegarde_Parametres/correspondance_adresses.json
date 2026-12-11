@@ -1,0 +1,2113 @@
+{
+  "_meta": {
+    "description": "Correspondance adresses OZW672 → lignes de paramètres BSB-LAN (PAC Atlantic Alféa Extensa duo, carte Siemens RVS21)",
+    "methode": "Ligne BSB-LAN calculée par adresse : l adresse OZW (ex. 0x2d058e) correspond au command ID BSB-LAN (0x2D3D058E) sans le 2e octet de routage (3D/3E, ignoré). L adresse est complétée à 6 chiffres hexadécimaux ; clé = 1er octet + 2 octets de poids faible.",
+    "date_generation": "2026-11-11",
+    "sources": [
+      "BSB-LAN master (github.com/fredlcore/BSB-LAN, BSB_LAN_custom_defs.h généré par appareil) : 174 datapoints",
+      "BSB-LAN v2.2.3 (tag v2.2.3, BSB_LAN_custom_defs.h.default, dernière table complète publiée) : 125 datapoints",
+      "Validation croisée : table d appariement manuelle notice (148/210 conformes ; les écarts restants sont des raffinements de sous-numéros BSB-LAN, ex. 6800/6801, périodes de congés 632-647)"
+    ],
+    "limites": [
+      "103 adresses du CSV (datapoints OZW/Atlantic spécifiques) n ont pas d équivalent dans les tables BSB-LAN : ligne vide",
+      "Divergences à vérifier vs notice : 0x2d0574 (BSB-LAN 700, notice 900), 0x50af2 (BSB-LAN 8901, notice 2056), 0x505e1/0x505e2 (BSB-LAN 7044/7045, notice 7070/7071), 0x508c6/0x507c9/0x51273/0x50da5 (notice 7823/7824/7825/7849)",
+      "Les libellés FR manquants sont donnés en allemand (langue source BSB-LAN) ; aucun libellé inventé"
+    ],
+    "statistiques": {
+      "datapoints_csv": 622,
+      "adresses_distinctes": 322,
+      "adresses_appariees": 261,
+      "sans_equivalent": 103
+    }
+  },
+  "adresses": {
+    "0x5000b": {
+      "ligne": "0",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "",
+      "type_bsb": "VT_DATETIME",
+      "macro": "S0"
+    },
+    "0x504b3": {
+      "ligne": "5",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Sommerzeitbeginn Tag/Monat",
+      "type_bsb": "VT_DAYMONTH",
+      "macro": "STR5"
+    },
+    "0x504b2": {
+      "ligne": "6",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Sommerzeitende Tag/Monat",
+      "type_bsb": "VT_DAYMONTH",
+      "macro": "STR6"
+    },
+    "0x50966": {
+      "ligne": "130",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Raumgerät 1 Status",
+      "type_bsb": "VT_ENUM",
+      "macro": "STR130"
+    },
+    "0x50967": {
+      "ligne": "131",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Raumgerät 2 Status",
+      "type_bsb": "VT_ENUM",
+      "macro": "STR131"
+    },
+    "0x50968": {
+      "ligne": "132",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Raumgerät P Status",
+      "type_bsb": "VT_ENUM",
+      "macro": "STR132"
+    },
+    "0x5096e": {
+      "ligne": "133",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Außenfühler P Status",
+      "type_bsb": "VT_ENUM",
+      "macro": "STR133"
+    },
+    "0x50993": {
+      "ligne": "134",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Repeater P Status",
+      "type_bsb": "VT_ENUM",
+      "macro": "STR134"
+    },
+    "0x5096a": {
+      "ligne": "135",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Bedieneinheit 1 Status",
+      "type_bsb": "VT_ENUM",
+      "macro": "STR135"
+    },
+    "0x5096c": {
+      "ligne": "136",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Bedieneinheit 2 Status",
+      "type_bsb": "VT_ENUM",
+      "macro": "STR136"
+    },
+    "0x5096d": {
+      "ligne": "137",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Bedieneinheit P Status",
+      "type_bsb": "VT_ENUM",
+      "macro": "STR137"
+    },
+    "0x5096b": {
+      "ligne": "138",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Servicegerät Status",
+      "type_bsb": "VT_ENUM",
+      "macro": "STR138"
+    },
+    "0x505e4": {
+      "ligne": "140",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Alle Geräte löschen",
+      "type_bsb": "VT_YESNO",
+      "macro": "STR140"
+    },
+    "0x50a8c": {
+      "ligne": "501",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "",
+      "type_bsb": "VT_TIMEPROG",
+      "macro": "S_WD_1"
+    },
+    "0x50a8d": {
+      "ligne": "501.1",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "",
+      "type_bsb": "VT_TIMEPROG",
+      "macro": "S_WD_2"
+    },
+    "0x50a8e": {
+      "ligne": "501.2",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "",
+      "type_bsb": "VT_TIMEPROG",
+      "macro": "S_WD_3"
+    },
+    "0x50a8f": {
+      "ligne": "501.3",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "",
+      "type_bsb": "VT_TIMEPROG",
+      "macro": "S_WD_4"
+    },
+    "0x50a90": {
+      "ligne": "501.4",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "",
+      "type_bsb": "VT_TIMEPROG",
+      "macro": "S_WD_5"
+    },
+    "0x50a91": {
+      "ligne": "501.5",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "",
+      "type_bsb": "VT_TIMEPROG",
+      "macro": "S_WD_6"
+    },
+    "0x50a92": {
+      "ligne": "501.6",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "",
+      "type_bsb": "VT_TIMEPROG",
+      "macro": "S_WD_7"
+    },
+    "0x505b2": {
+      "ligne": "516",
+      "source": "now",
+      "libelle_fr": "Valeurs par défaut prog. hor. CC1",
+      "libelle_de": "Standardwerte ZSP",
+      "type_bsb": "VT_YESNO",
+      "macro": "S516_0"
+    },
+    "0x50aa0": {
+      "ligne": "561",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "",
+      "type_bsb": "VT_TIMEPROG",
+      "macro": "S_WD_1"
+    },
+    "0x50aa1": {
+      "ligne": "561.1",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "",
+      "type_bsb": "VT_TIMEPROG",
+      "macro": "S_WD_2"
+    },
+    "0x50aa2": {
+      "ligne": "561.2",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "",
+      "type_bsb": "VT_TIMEPROG",
+      "macro": "S_WD_3"
+    },
+    "0x50aa3": {
+      "ligne": "561.3",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "",
+      "type_bsb": "VT_TIMEPROG",
+      "macro": "S_WD_4"
+    },
+    "0x50aa4": {
+      "ligne": "561.4",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "",
+      "type_bsb": "VT_TIMEPROG",
+      "macro": "S_WD_5"
+    },
+    "0x50aa5": {
+      "ligne": "561.5",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "",
+      "type_bsb": "VT_TIMEPROG",
+      "macro": "S_WD_6"
+    },
+    "0x50aa6": {
+      "ligne": "561.6",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "",
+      "type_bsb": "VT_TIMEPROG",
+      "macro": "S_WD_7"
+    },
+    "0x505b3": {
+      "ligne": "576",
+      "source": "now",
+      "libelle_fr": "Valeurs par défaut prog. hor. CC4",
+      "libelle_de": "Standardwerte ZSP",
+      "type_bsb": "VT_YESNO",
+      "macro": "S576_0"
+    },
+    "0x509c4": {
+      "ligne": "642",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Urlaubbeginn",
+      "type_bsb": "VT_VACATIONPROG",
+      "macro": "S642_0"
+    },
+    "0x509c5": {
+      "ligne": "643",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Urlaubende",
+      "type_bsb": "VT_VACATIONPROG",
+      "macro": "S_VACEND"
+    },
+    "0x509c6": {
+      "ligne": "634",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Periode 2 Beginn Tag/Monat",
+      "type_bsb": "VT_VACATIONPROG",
+      "macro": "STR634"
+    },
+    "0x509c7": {
+      "ligne": "635",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Periode 2 Ende Tag/Monat",
+      "type_bsb": "VT_VACATIONPROG",
+      "macro": "STR635"
+    },
+    "0x509c8": {
+      "ligne": "636",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Periode 3 Beginn Tag/Monat",
+      "type_bsb": "VT_VACATIONPROG",
+      "macro": "STR636"
+    },
+    "0x509c9": {
+      "ligne": "637",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Periode 3 Ende Tag/Monat",
+      "type_bsb": "VT_VACATIONPROG",
+      "macro": "STR637"
+    },
+    "0x509ca": {
+      "ligne": "638",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Periode 4 Beginn Tag/Monat",
+      "type_bsb": "VT_VACATIONPROG",
+      "macro": "STR638"
+    },
+    "0x509cb": {
+      "ligne": "639",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Periode 4 Ende Tag/Monat",
+      "type_bsb": "VT_VACATIONPROG",
+      "macro": "STR639"
+    },
+    "0x509cc": {
+      "ligne": "640",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Periode 5 Beginn Tag/Monat",
+      "type_bsb": "VT_VACATIONPROG",
+      "macro": "STR640"
+    },
+    "0x509cd": {
+      "ligne": "641",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Periode 5 Ende Tag/Monat",
+      "type_bsb": "VT_VACATIONPROG",
+      "macro": "STR641"
+    },
+    "0x509ce": {
+      "ligne": "642",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Periode 6 Beginn Tag/Monat",
+      "type_bsb": "VT_VACATIONPROG",
+      "macro": "STR642"
+    },
+    "0x509cf": {
+      "ligne": "643",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Periode 6 Ende Tag/Monat",
+      "type_bsb": "VT_VACATIONPROG",
+      "macro": "STR643"
+    },
+    "0x509d0": {
+      "ligne": "644",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Periode 7 Beginn Tag/Monat",
+      "type_bsb": "VT_VACATIONPROG",
+      "macro": "STR644"
+    },
+    "0x509d1": {
+      "ligne": "645",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Periode 7 Ende Tag/Monat",
+      "type_bsb": "VT_VACATIONPROG",
+      "macro": "STR645"
+    },
+    "0x509d2": {
+      "ligne": "646",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Periode 8 Beginn Tag/Monat",
+      "type_bsb": "VT_VACATIONPROG",
+      "macro": "STR646"
+    },
+    "0x509d3": {
+      "ligne": "647",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Periode 8 Ende Tag/Monat",
+      "type_bsb": "VT_VACATIONPROG",
+      "macro": "STR647"
+    },
+    "0x2d04c2": {
+      "ligne": "648",
+      "source": "now",
+      "libelle_fr": "Niveau de fonct. pendant vacances CC1",
+      "libelle_de": "Betriebsniveau bei Urlaub",
+      "type_bsb": "VT_ENUM",
+      "macro": "S648_0"
+    },
+    "0x2d0574": {
+      "ligne": "700",
+      "source": "now",
+      "libelle_fr": "Régime Circuit de chauffe 1",
+      "libelle_de": "Betriebsart Heizkreis 1",
+      "type_bsb": "VT_ENUM",
+      "macro": "S700_1"
+    },
+    "0x2d058e": {
+      "ligne": "710",
+      "source": "now",
+      "libelle_fr": "Consigne confort température ambiante CC1",
+      "libelle_de": "Komfortsollwert",
+      "type_bsb": "VT_TEMP",
+      "macro": "S710_0"
+    },
+    "0x2d0590": {
+      "ligne": "712",
+      "source": "now",
+      "libelle_fr": "Valeur de consigne réduite température ambiante CC1",
+      "libelle_de": "Raumtemperatur-Reduziertsollwert",
+      "type_bsb": "VT_TEMP",
+      "macro": "S712_0"
+    },
+    "0x2d0592": {
+      "ligne": "714",
+      "source": "now",
+      "libelle_fr": "Consigne horsgel température ambiante CC1",
+      "libelle_de": "Raumtemperatur-Frostschutzsollwert",
+      "type_bsb": "VT_TEMP",
+      "macro": "S714_0"
+    },
+    "0x2d05a5": {
+      "ligne": "716",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Komfortsollwert Maximum",
+      "type_bsb": "VT_TEMP",
+      "macro": "S716_0"
+    },
+    "0x2d05f6": {
+      "ligne": "720",
+      "source": "now",
+      "libelle_fr": "Pente de la courbe de chauffe 1",
+      "libelle_de": "Heizkennlinien-Steilheit",
+      "type_bsb": "VT_FP02",
+      "macro": "S720_0"
+    },
+    "0x2d0610": {
+      "ligne": "721",
+      "source": "now",
+      "libelle_fr": "Translation de la courbe de chauffe",
+      "libelle_de": "Heizkennlinien-Parallelverschiebung",
+      "type_bsb": "VT_TEMP",
+      "macro": "S721_0"
+    },
+    "0x2d05fd": {
+      "ligne": "730",
+      "source": "now",
+      "libelle_fr": "Commutation été/hiver circuit de chauffe 1",
+      "libelle_de": "Sommer/Winter Umschalttemperatur",
+      "type_bsb": "VT_TEMP_N",
+      "macro": "S730_0"
+    },
+    "0x210663": {
+      "ligne": "740",
+      "source": "now",
+      "libelle_fr": "Limitation mini température de départ CC1",
+      "libelle_de": "Vorlauftemperatur-Minimalbegrenzung",
+      "type_bsb": "VT_TEMP",
+      "macro": "S740_0"
+    },
+    "0x210662": {
+      "ligne": "741",
+      "source": "now",
+      "libelle_fr": "Limitation maxi température de départ CC1",
+      "libelle_de": "Vorlauftemperatur-Maximalbegrenzung",
+      "type_bsb": "VT_TEMP",
+      "macro": "S741_0"
+    },
+    "0x2d0603": {
+      "ligne": "750",
+      "source": "now",
+      "libelle_fr": "Facteur d'influence température ambiante CC1",
+      "libelle_de": "Raumtemperatur-Einflussfaktor",
+      "type_bsb": "VT_PERCENT",
+      "macro": "S750_0"
+    },
+    "0x2d0614": {
+      "ligne": "760",
+      "source": "now",
+      "libelle_fr": "Limitation de température ambiante CC1",
+      "libelle_de": "Raumtemperatur-Schaltdifferenz Ausschaltpunkt",
+      "type_bsb": "VT_TEMP_N",
+      "macro": "S760_0"
+    },
+    "0x2d05e8": {
+      "ligne": "780",
+      "source": "now",
+      "libelle_fr": "Réduction rapide CC1",
+      "libelle_de": "Schnellabsenkung",
+      "type_bsb": "VT_ENUM",
+      "macro": "S780_0"
+    },
+    "0x2d0607": {
+      "ligne": "790",
+      "source": "now",
+      "libelle_fr": "Optimis. heure d'enclenchement Avance maxi CC1",
+      "libelle_de": "Einschaltzeitoptimierung maximale Vorverlegung",
+      "type_bsb": "VT_MINUTES",
+      "macro": "S790_0"
+    },
+    "0x2d0609": {
+      "ligne": "791",
+      "source": "now",
+      "libelle_fr": "Optimis. heure de coupure, avance maxi CC1",
+      "libelle_de": "Ausschaltzeitoptimierung maximale Vorverlegung",
+      "type_bsb": "VT_MINUTES",
+      "macro": "S791_0"
+    },
+    "0x2d059e": {
+      "ligne": "800",
+      "source": "now",
+      "libelle_fr": "Début relèvem. Consigne réduite TA CC1",
+      "libelle_de": "Beginn-Raumtemperatur-Reduziertsollwert-Anhebung",
+      "type_bsb": "VT_TEMP_N",
+      "macro": "S800_0"
+    },
+    "0x2d059d": {
+      "ligne": "801",
+      "source": "now",
+      "libelle_fr": "Fin relèvement consigne réduite TA CC1",
+      "libelle_de": "Ende-Raumtemperatur-Reduziertsollwert-Anhebung",
+      "type_bsb": "VT_TEMP",
+      "macro": "S801_0"
+    },
+    "0x21065d": {
+      "ligne": "830",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Temperatur-Überhöhung Mischer Heizkreis",
+      "type_bsb": "VT_TEMP",
+      "macro": "S830_0"
+    },
+    "0x21065a": {
+      "ligne": "834",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Laufzeit Antrieb Heizkreis",
+      "type_bsb": "VT_SECONDS_WORD",
+      "macro": "S834_0"
+    },
+    "0x2d067b": {
+      "ligne": "850",
+      "source": "now",
+      "libelle_fr": "Fonction de séchage dalle",
+      "libelle_de": "Estrich-Austrocknungsfunktion",
+      "type_bsb": "VT_ENUM",
+      "macro": "S850_0"
+    },
+    "0x2d068a": {
+      "ligne": "851",
+      "source": "now",
+      "libelle_fr": "Consigne manuelle séchage chapes béton CC1",
+      "libelle_de": "Estrich Sollwert manuell",
+      "type_bsb": "VT_TEMP",
+      "macro": "S851_0"
+    },
+    "0x2d0df2": {
+      "ligne": "856",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Estrich Tag aktuell",
+      "type_bsb": "VT_DAYS",
+      "macro": "STR856"
+    },
+    "0x210b43": {
+      "ligne": "857",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Estrich-Austrocknung Tage erfüllt",
+      "type_bsb": "VT_BYTE",
+      "macro": "S857_0"
+    },
+    "0x507be": {
+      "ligne": "900",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Betriebsartumschaltung",
+      "type_bsb": "VT_ENUM",
+      "macro": "S900_0"
+    },
+    "0x310571": {
+      "ligne": "1600",
+      "source": "now",
+      "libelle_fr": "Régime ECS",
+      "libelle_de": "Betriebsart",
+      "type_bsb": "VT_ENUM",
+      "macro": "S_BA_TEXT"
+    },
+    "0x3106b9": {
+      "ligne": "1610",
+      "source": "now",
+      "libelle_fr": "Consigne nominale de température ECS",
+      "libelle_de": "Trinkwassertemperatur-Nennsollwert",
+      "type_bsb": "VT_TEMP",
+      "macro": "S1610_0"
+    },
+    "0x3106ba": {
+      "ligne": "1612",
+      "source": "now",
+      "libelle_fr": "Consigne réduite de température ECS",
+      "libelle_de": "Trinkwassertemperatur-Reduziertsollwert",
+      "type_bsb": "VT_TEMP",
+      "macro": "S1612_0"
+    },
+    "0x250722": {
+      "ligne": "1620",
+      "source": "now",
+      "libelle_fr": "Libération ECS",
+      "libelle_de": "Trinkwasserfreigabe",
+      "type_bsb": "VT_ENUM",
+      "macro": "S1620_0"
+    },
+    "0x310759": {
+      "ligne": "1640",
+      "source": "now",
+      "libelle_fr": "Fonction antilégionnelle",
+      "libelle_de": "Legionellenfunktion",
+      "type_bsb": "VT_ENUM",
+      "macro": "S1640_0"
+    },
+    "0x310738": {
+      "ligne": "1641",
+      "source": "now",
+      "libelle_fr": "Périodicité de la fonction anti-légionelles",
+      "libelle_de": "Legionellenfunktion Periodizität",
+      "type_bsb": "VT_BYTE",
+      "macro": "S1641_0"
+    },
+    "0x31075e": {
+      "ligne": "1642",
+      "source": "now",
+      "libelle_fr": "Fonction anti-légionelles Jour",
+      "libelle_de": "Legionellenfunktion Tag",
+      "type_bsb": "VT_ENUM",
+      "macro": "S1642_0"
+    },
+    "0x31075a": {
+      "ligne": "1644",
+      "source": "now",
+      "libelle_fr": "Heure de la fonction anti-légionnelles",
+      "libelle_de": "Zeitpunkt für Legionellenfunktion",
+      "type_bsb": "VT_HOUR_MINUTES_N",
+      "macro": "S1644_0"
+    },
+    "0x3106bc": {
+      "ligne": "1645",
+      "source": "now",
+      "libelle_fr": "Consigne fonction anti-légionnelle",
+      "libelle_de": "Legionellenfunktion Sollwert",
+      "type_bsb": "VT_TEMP",
+      "macro": "S1645_0"
+    },
+    "0x310496": {
+      "ligne": "1646",
+      "source": "now",
+      "libelle_fr": "Durée séjour sur consigne fonction légionelle",
+      "libelle_de": "Verweildauer auf Legionellenfunktions-Sollwert",
+      "type_bsb": "VT_MINUTES_WORD_N",
+      "macro": "S1646_0"
+    },
+    "0x3108ab": {
+      "ligne": "1647",
+      "source": "now",
+      "libelle_fr": "Fonction. pompe circul .pendant fonction légion.",
+      "libelle_de": "Zirkulationspumpenbetrieb während Legionellenfkt",
+      "type_bsb": "VT_ONOFF",
+      "macro": "S1647_0"
+    },
+    "0x25072e": {
+      "ligne": "1660",
+      "source": "now",
+      "libelle_fr": "Libération de la pompe de circulation ECS",
+      "libelle_de": "Trinkwasser Zirkulationspumpe Freigabe",
+      "type_bsb": "VT_ENUM",
+      "macro": "S1660_0"
+    },
+    "0x590436": {
+      "ligne": "2886",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Kompensation Wärmedefizit",
+      "type_bsb": "VT_ONOFF",
+      "macro": "STR2886"
+    },
+    "0x5912f3": {
+      "ligne": "2916",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Sollwert WP Max TWW",
+      "type_bsb": "VT_TEMP",
+      "macro": "STR2916"
+    },
+    "0x590df3": {
+      "ligne": "2920",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Bei EW Sperre",
+      "type_bsb": "VT_ENUM",
+      "macro": "STR2920"
+    },
+    "0x31071d": {
+      "ligne": "5024",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Trinkwasser Schaltdifferenz",
+      "type_bsb": "VT_TEMP",
+      "macro": "S5024_0"
+    },
+    "0x250731": {
+      "ligne": "5030",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Trinkwasser Ladezeitbegrenzung",
+      "type_bsb": "VT_MINUTES_WORD_N",
+      "macro": "S5030_0"
+    },
+    "0x2508bd": {
+      "ligne": "5055",
+      "source": "now",
+      "libelle_fr": "Température min. refroidissem. adiab. Ballon ECS",
+      "libelle_de": "Trinkwasserspeicher Rückkühltemperatur",
+      "type_bsb": "VT_TEMP",
+      "macro": "S5055_0"
+    },
+    "0x310714": {
+      "ligne": "5057",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Trinkwasserspeicher Rückkühlung Kollektor",
+      "type_bsb": "VT_ENUM",
+      "macro": "S5057_0"
+    },
+    "0x250688": {
+      "ligne": "5061",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Trinkwasser Elektroeinsatz Freigabe",
+      "type_bsb": "VT_ENUM",
+      "macro": "S5061_0"
+    },
+    "0x250a11": {
+      "ligne": "5093",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Pufferspeicher mit Solareinbindung",
+      "type_bsb": "VT_YESNO",
+      "macro": "S5093_0"
+    },
+    "0x50712": {
+      "ligne": "5700",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Voreinstellung",
+      "type_bsb": "VT_ENUM",
+      "macro": "STR5700"
+    },
+    "0x505fe": {
+      "ligne": "6120",
+      "source": "now",
+      "libelle_fr": "Hors-gel de l'installation",
+      "libelle_de": "Anlagefrostschutz",
+      "type_bsb": "VT_ONOFF",
+      "macro": "S6120_0"
+    },
+    "0x50bbf": {
+      "ligne": "6201",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Fühler löschen",
+      "type_bsb": "VT_YESNO",
+      "macro": "STR6201"
+    },
+    "0x505d5": {
+      "ligne": "6205",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Parameter zurücksetzen",
+      "type_bsb": "VT_YESNO",
+      "macro": "S6205_0"
+    },
+    "0x49061d": {
+      "ligne": "6498",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Teilschema Sonnenkollektor",
+      "type_bsb": "VT_UNKNOWN",
+      "macro": "STR6498"
+    },
+    "0x250620": {
+      "ligne": "6490",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Teilschema Trinkwasserspeicher",
+      "type_bsb": "VT_UNKNOWN",
+      "macro": "STR6490"
+    },
+    "0x5061f": {
+      "ligne": "6489",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Teilschema Heizkreis 3/P",
+      "type_bsb": "VT_UNKNOWN",
+      "macro": "STR6489"
+    },
+    "0x21061e": {
+      "ligne": "6486",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Teilschema Heizkreis 1",
+      "type_bsb": "VT_UNKNOWN",
+      "macro": "STR6486"
+    },
+    "0x690a7a": {
+      "ligne": "6487",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Teilschema Kühlkreis 1",
+      "type_bsb": "VT_UNKNOWN",
+      "macro": "STR6487"
+    },
+    "0x22061e": {
+      "ligne": "6488",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Teilschema Heizkreis 2",
+      "type_bsb": "VT_UNKNOWN",
+      "macro": "STR6488"
+    },
+    "0x23061e": {
+      "ligne": "6489",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Teilschema Heizkreis 3/P",
+      "type_bsb": "VT_UNKNOWN",
+      "macro": "STR6489"
+    },
+    "0x507c0": {
+      "ligne": "6491",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Teilschema Umformer",
+      "type_bsb": "VT_UNKNOWN",
+      "macro": "STR6491"
+    },
+    "0x51061b": {
+      "ligne": "6494",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Teilschema Feststoffkessel",
+      "type_bsb": "VT_UNKNOWN",
+      "macro": "STR6494"
+    },
+    "0x5082a": {
+      "ligne": "6496",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Teilschema Schwimmbad",
+      "type_bsb": "VT_UNKNOWN",
+      "macro": "STR6496"
+    },
+    "0x310b14": {
+      "ligne": "6497",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Teilschema Trinkwasser Durchlauferhitzer",
+      "type_bsb": "VT_UNKNOWN",
+      "macro": "STR6497"
+    },
+    "0x50abc": {
+      "ligne": "8199",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Kaskaden Zustand",
+      "type_bsb": "VT_UNKNOWN",
+      "macro": "STR8199"
+    },
+    "0x5000c": {
+      "ligne": "6600",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "LPB-Adresse",
+      "type_bsb": "VT_LPBADDR",
+      "macro": "S6600_1"
+    },
+    "0x5009a": {
+      "ligne": "10020.0",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Fehlermeldung",
+      "type_bsb": "VT_ENUM",
+      "macro": "S10020P0_0"
+    },
+    "0x5906ac": {
+      "ligne": "6711",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Reset Wärmepumpe",
+      "type_bsb": "VT_YESNO",
+      "macro": "STR6711"
+    },
+    "0x506d3": {
+      "ligne": "6800",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Zeitstempel Fehlerhistorie Eintrag 1",
+      "type_bsb": "VT_DATETIME",
+      "macro": "S6800_0"
+    },
+    "0x50814": {
+      "ligne": "6801",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Fehlercode Historie Eintrag 1",
+      "type_bsb": "VT_ENUM",
+      "macro": "S6801_0"
+    },
+    "0x506d4": {
+      "ligne": "6802",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Zeitstempel Fehlerhistorie Eintrag 2",
+      "type_bsb": "VT_DATETIME",
+      "macro": "S6802_0"
+    },
+    "0x50815": {
+      "ligne": "6803",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Fehlercode Historie Eintrag 2",
+      "type_bsb": "VT_ENUM",
+      "macro": "S6803_0"
+    },
+    "0x506d5": {
+      "ligne": "6804",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Zeitstempel Fehlerhistorie Eintrag 3",
+      "type_bsb": "VT_DATETIME",
+      "macro": "S6804_0"
+    },
+    "0x50816": {
+      "ligne": "6805",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Fehlercode Historie Eintrag 3",
+      "type_bsb": "VT_ENUM",
+      "macro": "S6805_0"
+    },
+    "0x506d6": {
+      "ligne": "6806",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Zeitstempel Fehlerhistorie Eintrag 4",
+      "type_bsb": "VT_DATETIME",
+      "macro": "S6806_0"
+    },
+    "0x50817": {
+      "ligne": "6807",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Fehlercode Historie Eintrag 4",
+      "type_bsb": "VT_ENUM",
+      "macro": "S6807_0"
+    },
+    "0x506d7": {
+      "ligne": "6808",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Zeitstempel Fehlerhistorie Eintrag 5",
+      "type_bsb": "VT_DATETIME",
+      "macro": "S6808_0"
+    },
+    "0x50818": {
+      "ligne": "6809",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Fehlercode Historie Eintrag 5",
+      "type_bsb": "VT_ENUM",
+      "macro": "S6809_0"
+    },
+    "0x506d8": {
+      "ligne": "6810",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Zeitstempel Fehlerhistorie Eintrag 6",
+      "type_bsb": "VT_DATETIME",
+      "macro": "S6810_0"
+    },
+    "0x50819": {
+      "ligne": "6811",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Fehlercode Historie Eintrag 6",
+      "type_bsb": "VT_ENUM",
+      "macro": "S6811_0"
+    },
+    "0x506d9": {
+      "ligne": "6812",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Zeitstempel Fehlerhistorie Eintrag 7",
+      "type_bsb": "VT_DATETIME",
+      "macro": "S6812_0"
+    },
+    "0x5081a": {
+      "ligne": "6813",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Fehlercode Historie Eintrag 7",
+      "type_bsb": "VT_ENUM",
+      "macro": "S6813_0"
+    },
+    "0x506da": {
+      "ligne": "6814",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Zeitstempel Fehlerhistorie Eintrag 8",
+      "type_bsb": "VT_DATETIME",
+      "macro": "S6814_0"
+    },
+    "0x5081b": {
+      "ligne": "6815",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Fehlercode Historie Eintrag 8",
+      "type_bsb": "VT_ENUM",
+      "macro": "S6815_0"
+    },
+    "0x506db": {
+      "ligne": "6816",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Zeitstempel Fehlerhistorie Eintrag 9",
+      "type_bsb": "VT_DATETIME",
+      "macro": "S6816_0"
+    },
+    "0x5081c": {
+      "ligne": "6817",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Fehlercode Historie Eintrag 9",
+      "type_bsb": "VT_ENUM",
+      "macro": "S6817_0"
+    },
+    "0x506dc": {
+      "ligne": "6818",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Zeitstempel Fehlerhistorie Eintrag 10",
+      "type_bsb": "VT_DATETIME",
+      "macro": "S6818_0"
+    },
+    "0x5081d": {
+      "ligne": "6819",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Fehlercode Historie Eintrag 10",
+      "type_bsb": "VT_ENUM",
+      "macro": "S6819_0"
+    },
+    "0x5009c": {
+      "ligne": "10021.0",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Wartungsmeldung",
+      "type_bsb": "VT_ENUM",
+      "macro": "S10021P0_0"
+    },
+    "0x505e1": {
+      "ligne": "7044",
+      "source": "now",
+      "libelle_fr": "Limite des mois depuis la dernière maintenance",
+      "libelle_de": "Wartungsintervall",
+      "type_bsb": "VT_MONTHS_N",
+      "macro": "S7044_0"
+    },
+    "0x505e2": {
+      "ligne": "7045",
+      "source": "now",
+      "libelle_fr": "Mois depuis dernière maintenance",
+      "libelle_de": "Zeit seit der Wartung",
+      "type_bsb": "VT_MONTHS",
+      "macro": "S7045_0"
+    },
+    "0x5906b3": {
+      "ligne": "7073",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Akt Starts Verd1 / Betriebsstunde",
+      "type_bsb": "VT_FP1",
+      "macro": "STR7073"
+    },
+    "0x506ad": {
+      "ligne": "7141",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Notbetrieb",
+      "type_bsb": "VT_ONOFF",
+      "macro": "STR7141"
+    },
+    "0x506ae": {
+      "ligne": "7142",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Notbetrieb Funktionsstart",
+      "type_bsb": "VT_ENUM",
+      "macro": "STR7142"
+    },
+    "0x50528": {
+      "ligne": "7150",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Aussentemperatur-Simulation",
+      "type_bsb": "VT_TEMP_N",
+      "macro": "S7150_0"
+    },
+    "0x50073": {
+      "ligne": "7700",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Relaistest",
+      "type_bsb": "VT_ENUM",
+      "macro": "S7700_0"
+    },
+    "0x5040e": {
+      "ligne": "7710",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Ausgangstest Ux",
+      "type_bsb": "VT_VOLTAGE_N",
+      "macro": "S7710_0"
+    },
+    "0x70b38": {
+      "ligne": "7712",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "PWM-Signal UX1",
+      "type_bsb": "VT_PERCENT",
+      "macro": "STR7712"
+    },
+    "0x6040e": {
+      "ligne": "7716",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Ausgangstest UX2",
+      "type_bsb": "VT_PERCENT",
+      "macro": "STR7716"
+    },
+    "0x604a2": {
+      "ligne": "7719",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "PWM-Signal UX2",
+      "type_bsb": "VT_PERCENT",
+      "macro": "STR7719"
+    },
+    "0x50d82": {
+      "ligne": "7722",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Kühlbetrieb D2",
+      "type_bsb": "VT_ONOFF",
+      "macro": "STR7722"
+    },
+    "0x5127b": {
+      "ligne": "7723",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Wärmepumpe D3",
+      "type_bsb": "VT_ONOFF",
+      "macro": "STR7723"
+    },
+    "0x7040e": {
+      "ligne": "7724",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Ausgangstest UX3",
+      "type_bsb": "VT_PERCENT",
+      "macro": "STR7724"
+    },
+    "0x71238": {
+      "ligne": "7725",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Spannungssignal U4 (Ux3)",
+      "type_bsb": "VT_VOLTAGE",
+      "macro": "STR7725"
+    },
+    "0x5056b": {
+      "ligne": "7820",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Fühlertemperatur BX1",
+      "type_bsb": "VT_TEMP",
+      "macro": "S7820_0"
+    },
+    "0x5056c": {
+      "ligne": "7821",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Fühlertemperatur BX2",
+      "type_bsb": "VT_TEMP",
+      "macro": "S7821_0"
+    },
+    "0x50791": {
+      "ligne": "7822",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Fühlertemperatur BX3",
+      "type_bsb": "VT_TEMP",
+      "macro": "S7822_0"
+    },
+    "0x508c6": {
+      "ligne": "7734",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Vorlauftemperatur B12",
+      "type_bsb": "VT_TEMP",
+      "macro": "S7734_0"
+    },
+    "0x507c9": {
+      "ligne": "7808",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Fühlertemperatur BX5",
+      "type_bsb": "VT_TEMP",
+      "macro": "STR7824"
+    },
+    "0x51273": {
+      "ligne": "7809",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Fühlertemperatur BX6",
+      "type_bsb": "VT_TEMP",
+      "macro": "STR7809"
+    },
+    "0x50793": {
+      "ligne": "7830",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Fühlertemperatur BX21 Modul 1",
+      "type_bsb": "VT_TEMP",
+      "macro": "S7830_0"
+    },
+    "0x5079a": {
+      "ligne": "7832",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Fühlertemperatur BX21 Modul 2",
+      "type_bsb": "VT_TEMP",
+      "macro": "S7832_0"
+    },
+    "0x50da4": {
+      "ligne": "7846",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Kontaktzustand H2",
+      "type_bsb": "VT_CLOSEDOPEN",
+      "macro": "STR7846"
+    },
+    "0x50da5": {
+      "ligne": "7847",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Zustand Kontakt H2, Modul 2",
+      "type_bsb": "VT_CLOSEDOPEN",
+      "macro": "STR7847"
+    },
+    "0x503f8": {
+      "ligne": "7911",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Eingang EX1",
+      "type_bsb": "VT_VOLTAGEONOFF",
+      "macro": "STR7911"
+    },
+    "0x503f9": {
+      "ligne": "7912",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Eingang EX2",
+      "type_bsb": "VT_VOLTAGEONOFF",
+      "macro": "STR7912"
+    },
+    "0x503fa": {
+      "ligne": "7913",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Eingang EX3",
+      "type_bsb": "VT_VOLTAGEONOFF",
+      "macro": "STR7913"
+    },
+    "0x51219": {
+      "ligne": "7974",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Fühlertemperatur BX32",
+      "type_bsb": "VT_TEMP",
+      "macro": "STR7974"
+    },
+    "0x5121a": {
+      "ligne": "7975",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Fühlertemperatur BX33",
+      "type_bsb": "VT_TEMP",
+      "macro": "STR7975"
+    },
+    "0x5121b": {
+      "ligne": "7976",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Fühlertemperatur BX34",
+      "type_bsb": "VT_TEMP",
+      "macro": "STR7976"
+    },
+    "0x5126f": {
+      "ligne": "7977",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Fühlertemperatur BX35",
+      "type_bsb": "VT_TEMP",
+      "macro": "STR7977"
+    },
+    "0x51270": {
+      "ligne": "7978",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Fühlertemperatur BX36",
+      "type_bsb": "VT_TEMP",
+      "macro": "STR7978"
+    },
+    "0x51285": {
+      "ligne": "7996",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Zustand Kontakt H33",
+      "type_bsb": "VT_CLOSEDOPEN",
+      "macro": "STR7996"
+    },
+    "0x517c7": {
+      "ligne": "8000",
+      "source": "v2.2.3",
+      "libelle_fr": "Etat du circuit de chauffage 1",
+      "libelle_de": "Status Heizkreis 1",
+      "type_bsb": "VT_UNKNOWN",
+      "macro": "STR8000"
+    },
+    "0x517c9": {
+      "ligne": "8001",
+      "source": "v2.2.3",
+      "libelle_fr": "Etat du circuit de chauffage 2",
+      "libelle_de": "Status Heizkreis 2",
+      "type_bsb": "VT_UNKNOWN",
+      "macro": "STR8001"
+    },
+    "0x517dc": {
+      "ligne": "8006",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Status Wärmepumpe",
+      "type_bsb": "VT_ENUM",
+      "macro": "STR8006"
+    },
+    "0x517e6": {
+      "ligne": "8022",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Status Zusatzerzeuger",
+      "type_bsb": "VT_ENUM",
+      "macro": "STR8022"
+    },
+    "0x50521": {
+      "ligne": "8700",
+      "source": "now",
+      "libelle_fr": "Température extérieure locale",
+      "libelle_de": "Aussentemperatur",
+      "type_bsb": "VT_TEMP",
+      "macro": "S8700_0"
+    },
+    "0x5056f": {
+      "ligne": "8701",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Aussentemperatur Minimum",
+      "type_bsb": "VT_TEMP",
+      "macro": "S8701_0"
+    },
+    "0x5056e": {
+      "ligne": "8702",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Aussentemperatur Maximum",
+      "type_bsb": "VT_TEMP",
+      "macro": "S8702_0"
+    },
+    "0x505f0": {
+      "ligne": "8703",
+      "source": "now",
+      "libelle_fr": "Température extérieure résultante",
+      "libelle_de": "Aussentemperatur gedämpft",
+      "type_bsb": "VT_TEMP",
+      "macro": "S8703_0"
+    },
+    "0x505f2": {
+      "ligne": "8704",
+      "source": "now",
+      "libelle_fr": "Température extérieure mélangée",
+      "libelle_de": "Aussentemperatur gemischt",
+      "type_bsb": "VT_TEMP",
+      "macro": "S8704_0"
+    },
+    "0x2d067d": {
+      "ligne": "855",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Vorlauftemperatur-Sollwert Estrich-Austrocknung",
+      "type_bsb": "VT_TEMP",
+      "macro": "S855_0"
+    },
+    "0x2e067d": {
+      "ligne": "1155",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "TODO Thision 1155 Estrich Sollwert aktuell [Tage]",
+      "type_bsb": "VT_TEMP",
+      "macro": "STR1155"
+    },
+    "0x2e0df2": {
+      "ligne": "1157",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Estrich Tag erfüllt",
+      "type_bsb": "VT_DAYS",
+      "macro": "STR1157"
+    },
+    "0x220b43": {
+      "ligne": "1157",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Estrich-Austrocknung Tage erfüllt",
+      "type_bsb": "VT_BYTE",
+      "macro": "S1157_0"
+    },
+    "0x2d051e": {
+      "ligne": "8740",
+      "source": "now",
+      "libelle_fr": "Température ambiante 1",
+      "libelle_de": "Raumtemperatur-Istwert 1",
+      "type_bsb": "VT_TEMP",
+      "macro": "S8740_0"
+    },
+    "0x2d0593": {
+      "ligne": "8741",
+      "source": "now",
+      "libelle_fr": "Consigne actuelle de température Ambiante",
+      "libelle_de": "Raumtemperatur-Sollwert 1",
+      "type_bsb": "VT_TEMP",
+      "macro": "S8741_0"
+    },
+    "0x210518": {
+      "ligne": "8743",
+      "source": "now",
+      "libelle_fr": "Température de départ circuit de chauffe 1",
+      "libelle_de": "Vorlauftemperatur Istwert Heizkreis 1",
+      "type_bsb": "VT_TEMP",
+      "macro": "S8743_0"
+    },
+    "0x210667": {
+      "ligne": "8744",
+      "source": "now",
+      "libelle_fr": "Consigne de départ H1",
+      "libelle_de": "Vorlauftemperatur-Sollwert resultierend HK1",
+      "type_bsb": "VT_TEMP",
+      "macro": "S8744_0"
+    },
+    "0x2e0593": {
+      "ligne": "8771",
+      "source": "now",
+      "libelle_fr": "Consigne actuelle de température ambiante CC2",
+      "libelle_de": "Raumtemperatur-Sollwert 2",
+      "type_bsb": "VT_TEMP",
+      "macro": "S8771_0"
+    },
+    "0x220518": {
+      "ligne": "8773",
+      "source": "now",
+      "libelle_fr": "Température de départ circuit de chauffe 2",
+      "libelle_de": "Vorlauftemperatur Istwert Heizkreis 2",
+      "type_bsb": "VT_TEMP",
+      "macro": "S8773_0"
+    },
+    "0x220667": {
+      "ligne": "8774",
+      "source": "now",
+      "libelle_fr": "Consigne de départ H2",
+      "libelle_de": "Vorlauftemperatur-Sollwert resultierend HK2",
+      "type_bsb": "VT_TEMP",
+      "macro": "S8774_0"
+    },
+    "0x31052f": {
+      "ligne": "8830",
+      "source": "now",
+      "libelle_fr": "Température mesurée ECS en haut (B3)",
+      "libelle_de": "Trinkwassertemperatur-Istwert Oben (B3)",
+      "type_bsb": "VT_TEMP",
+      "macro": "S8830_0"
+    },
+    "0x590537": {
+      "ligne": "8410",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Rücklauftemperatur WP",
+      "type_bsb": "VT_TEMP",
+      "macro": "STR8410"
+    },
+    "0x590767": {
+      "ligne": "8411",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Sollwert WP",
+      "type_bsb": "VT_TEMP",
+      "macro": "STR8411"
+    },
+    "0x59052d": {
+      "ligne": "8412",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Vorlauftemperatur WP",
+      "type_bsb": "VT_TEMP",
+      "macro": "STR8412"
+    },
+    "0x50af9": {
+      "ligne": "8900",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Schwimmbadtemperatur-Istwert (B13)",
+      "type_bsb": "VT_TEMP",
+      "macro": "S8900_0"
+    },
+    "0x50af2": {
+      "ligne": "8901",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Sollwerttemperatur Schwimmbad",
+      "type_bsb": "VT_TEMP",
+      "macro": "S8901_0"
+    },
+    "0x5905cb": {
+      "ligne": "2803",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Nachlaufzeit Kondensatorpumpe",
+      "type_bsb": "VT_SECONDS_SHORT",
+      "macro": "STR2803"
+    },
+    "0x5904f2": {
+      "ligne": "2843",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Verdichterstillstandszeit Min",
+      "type_bsb": "VT_MINUTES_SHORT",
+      "macro": "STR2843"
+    },
+    "0x5905cf": {
+      "ligne": "2844",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Ausschalttemperatur max",
+      "type_bsb": "VT_TEMP",
+      "macro": "STR2844"
+    },
+    "0x590495": {
+      "ligne": "2862",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Sperrzeit Stufe/Mod",
+      "type_bsb": "VT_MINUTES_SHORT",
+      "macro": "STR2862"
+    },
+    "0x5914b4": {
+      "ligne": "2873",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Verdichtermodulation Laufzeit",
+      "type_bsb": "VT_SECONDS_WORD",
+      "macro": "STR2873"
+    },
+    "0x50d02": {
+      "ligne": "2882",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Freigabeintegral Elektro-Vorlauf",
+      "type_bsb": "VT_UINT",
+      "macro": "STR2882"
+    },
+    "0x590d2e": {
+      "ligne": "2884",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Freigabe Elektro-Vorlauf unter Außentemperatur",
+      "type_bsb": "VT_TEMP",
+      "macro": "STR2884"
+    },
+    "0x504c0": {
+      "ligne": "5710",
+      "source": "now",
+      "libelle_fr": "Circuit de chauffage 1",
+      "libelle_de": "Heizkreis 1",
+      "type_bsb": "VT_ONOFF",
+      "macro": "S5710_0"
+    },
+    "0x50a73": {
+      "ligne": "5711",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Kühlkreis 1 //FUJITSU",
+      "type_bsb": "VT_ENUM",
+      "macro": "STR5711"
+    },
+    "0x604c0": {
+      "ligne": "5715",
+      "source": "now",
+      "libelle_fr": "Circuit de chauffage 2",
+      "libelle_de": "Heizkreis 2",
+      "type_bsb": "VT_ONOFF",
+      "macro": "S5715_0"
+    },
+    "0x25071c": {
+      "ligne": "5731",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Trinkwasser-Stellglied Q3",
+      "type_bsb": "VT_ENUM",
+      "macro": "S5731_0"
+    },
+    "0x51119": {
+      "ligne": "5806",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Typ Elektroeinsatz Vorlauf",
+      "type_bsb": "VT_ENUM",
+      "macro": "STR5806"
+    },
+    "0x509fd": {
+      "ligne": "5980",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Funktion Eingang EX1",
+      "type_bsb": "VT_ENUM",
+      "macro": "STR5980"
+    },
+    "0x509fe": {
+      "ligne": "5981",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Wirksinn Eingang EX1",
+      "type_bsb": "VT_ENUM",
+      "macro": "STR5981"
+    },
+    "0x507ce": {
+      "ligne": "5982",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Funktion Eingang EX2",
+      "type_bsb": "VT_ENUM",
+      "macro": "S5982_0"
+    },
+    "0x507d1": {
+      "ligne": "5983",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Wirksinn Eingang EX2",
+      "type_bsb": "VT_ENUM",
+      "macro": "S5983_0"
+    },
+    "0x50b7e": {
+      "ligne": "5985",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Wirksinn Eingang EX3",
+      "type_bsb": "VT_ENUM",
+      "macro": "STR5985"
+    },
+    "0x508b6": {
+      "ligne": "6098",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Messwertkorrektur Kollektorfühler 1 (B6)",
+      "type_bsb": "VT_TEMP",
+      "macro": "S6098_0"
+    },
+    "0x505f1": {
+      "ligne": "6100",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Aussentemperaturfühler Messwertkorrektur",
+      "type_bsb": "VT_TEMP",
+      "macro": "S6100_0"
+    },
+    "0x50855": {
+      "ligne": "6117",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Zentrale Sollwertführung",
+      "type_bsb": "VT_TEMP_N",
+      "macro": "S6117_0"
+    },
+    "0x5000e": {
+      "ligne": "6220",
+      "source": "now",
+      "libelle_fr": "Version du logiciel",
+      "libelle_de": "Geräte-SW-Version",
+      "type_bsb": "VT_FP1",
+      "macro": "S6220_0"
+    },
+    "0x50001": {
+      "ligne": "6224",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Geräte-Identifikation",
+      "type_bsb": "VT_STRING",
+      "macro": "S6224_0"
+    },
+    "0x51224": {
+      "ligne": "6375",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Relaisausgang QX35",
+      "type_bsb": "VT_ENUM",
+      "macro": "STR6375"
+    },
+    "0x51264": {
+      "ligne": "6420",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Funktion Eingang H33",
+      "type_bsb": "VT_ENUM",
+      "macro": "STR6420"
+    },
+    "0x51277": {
+      "ligne": "6421",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Wirksinn Kontakt H33",
+      "type_bsb": "VT_ENUM",
+      "macro": "STR6421"
+    },
+    "0x50ad1": {
+      "ligne": "8402",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Elektroeinsatz 1 Vorlauf",
+      "type_bsb": "VT_ONOFF",
+      "macro": "STR8402"
+    },
+    "0x509be": {
+      "ligne": "8403",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Elektroeinsatz 2 Vorlauf",
+      "type_bsb": "VT_ONOFF",
+      "macro": "STR8403"
+    },
+    "0x509b9": {
+      "ligne": "8406",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Kondensatorpumpe Q9",
+      "type_bsb": "VT_ONOFF",
+      "macro": "STR8406"
+    },
+    "0x50d2a": {
+      "ligne": "8413",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Modulation des Kompressors",
+      "type_bsb": "VT_PERCENT",
+      "macro": "STR8413"
+    },
+    "0x512f4": {
+      "ligne": "8414",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Elektro-Vorlauf Modulation",
+      "type_bsb": "VT_PERCENT",
+      "macro": "STR8414"
+    },
+    "0x5905c3": {
+      "ligne": "8425",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Temperaturspreizung Kondensator",
+      "type_bsb": "VT_TEMP",
+      "macro": "STR8425"
+    },
+    "0x590897": {
+      "ligne": "8450",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Betriebsstunden Verdichter 1",
+      "type_bsb": "VT_HOURS",
+      "macro": "STR8450"
+    },
+    "0x5906c6": {
+      "ligne": "8454",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Sperrdauer WP",
+      "type_bsb": "VT_HOURS",
+      "macro": "STR8454"
+    },
+    "0x5906c1": {
+      "ligne": "8455",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Zähler Anzahl Sperren WP",
+      "type_bsb": "VT_DWORD",
+      "macro": "STR8455"
+    },
+    "0x5906c5": {
+      "ligne": "8456",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Betriebsstunden Elektro Vorlauf",
+      "type_bsb": "VT_HOURS",
+      "macro": "STR8456"
+    },
+    "0x5906c0": {
+      "ligne": "8457",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Startzähler Elektro Vorlauf",
+      "type_bsb": "VT_DWORD",
+      "macro": "STR8457"
+    },
+    "0x509a5": {
+      "ligne": "8730",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Zustand Heizkreispumpe (Q2)",
+      "type_bsb": "VT_ONOFF",
+      "macro": "S8730_0"
+    },
+    "0x509a6": {
+      "ligne": "8731",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Zustand Heizkreismischer Auf (Y1)",
+      "type_bsb": "VT_ONOFF",
+      "macro": "S8731_0"
+    },
+    "0x509a7": {
+      "ligne": "8732",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Zustand Heizkreismischer Zu (Y2)",
+      "type_bsb": "VT_ONOFF",
+      "macro": "S8732_0"
+    },
+    "0x690a79": {
+      "ligne": "8756",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Vorlauftemperatur Kühlen 1",
+      "type_bsb": "VT_TEMP",
+      "macro": "STR8756"
+    },
+    "0x690a1d": {
+      "ligne": "8756",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Vorlauftemperatur Kühlen 1",
+      "type_bsb": "VT_TEMP",
+      "macro": "STR8756"
+    },
+    "0x504c3": {
+      "ligne": "9401",
+      "source": "v2.2.3",
+      "libelle_fr": "Commande inconnue",
+      "libelle_de": "Unknown command",
+      "type_bsb": "VT_UNKNOWN",
+      "macro": "STR10200"
+    },
+    "0x509a3": {
+      "ligne": "8820",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Zustand Trinkwasserpumpe (Q3)",
+      "type_bsb": "VT_ONOFF",
+      "macro": "S8820_0"
+    },
+    "0x509ae": {
+      "ligne": "8821",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Elektroeinsatz TWW K6",
+      "type_bsb": "VT_ONOFF",
+      "macro": "STR8821"
+    },
+    "0x31074b": {
+      "ligne": "8831",
+      "source": "now",
+      "libelle_fr": "Consigne actuelle de température ECS",
+      "libelle_de": "Trinkwassertemperatur-Sollwert aktuell",
+      "type_bsb": "VT_TEMP",
+      "macro": "S8831_0"
+    },
+    "0x2506c2": {
+      "ligne": "8840",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Betriebsstunden TWW-Pumpe",
+      "type_bsb": "VT_HOURS",
+      "macro": "STR8840"
+    },
+    "0x2506bd": {
+      "ligne": "8841",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Startzähler TWW-Pumpe",
+      "type_bsb": "VT_DWORD",
+      "macro": "STR8841"
+    },
+    "0x2506c3": {
+      "ligne": "8842",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Betriebsstunden Elektro TWW",
+      "type_bsb": "VT_HOURS",
+      "macro": "STR8842"
+    },
+    "0x2506be": {
+      "ligne": "8843",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Startzähler Elektro TWW",
+      "type_bsb": "VT_DWORD",
+      "macro": "STR8843"
+    },
+    "0x504b8": {
+      "ligne": "9406",
+      "source": "v2.2.3",
+      "libelle_fr": "Commande inconnue",
+      "libelle_de": "Unknown command",
+      "type_bsb": "VT_UNKNOWN",
+      "macro": "STR10200"
+    },
+    "0x5051f": {
+      "ligne": "8950",
+      "source": "now",
+      "libelle_fr": "Signal de processus départ segment",
+      "libelle_de": "Schienenvorlauftemperatur-Istwert",
+      "type_bsb": "VT_TEMP",
+      "macro": "S8950_0"
+    },
+    "0x50783": {
+      "ligne": "8951",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Schienenvorlauftemperatur-Sollwert",
+      "type_bsb": "VT_TEMP",
+      "macro": "S8951_0"
+    },
+    "0x50d28": {
+      "ligne": "8957",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Schienenvorlaufsollwert Kälte",
+      "type_bsb": "VT_TEMP",
+      "macro": "STR8957"
+    },
+    "0x50b02": {
+      "ligne": "9413",
+      "source": "v2.2.3",
+      "libelle_fr": "Commande inconnue",
+      "libelle_de": "Unknown command",
+      "type_bsb": "VT_UNKNOWN",
+      "macro": "STR10200"
+    },
+    "0x509ba": {
+      "ligne": "9031",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Zustand Multifunktionales Relais (QX1)",
+      "type_bsb": "VT_ONOFF",
+      "macro": "S9031_0"
+    },
+    "0x509bb": {
+      "ligne": "9032",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Zustand Multifunktionales Relais (QX2)",
+      "type_bsb": "VT_ONOFF",
+      "macro": "S9032_0"
+    },
+    "0x509bc": {
+      "ligne": "9033",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Zustand Multifunktionales Relais (QX3)",
+      "type_bsb": "VT_ONOFF",
+      "macro": "S9033_0"
+    },
+    "0x509bd": {
+      "ligne": "9034",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Zustand Multifunktionales Relais (QX4)",
+      "type_bsb": "VT_ONOFF",
+      "macro": "S9034_0"
+    },
+    "0x50abd": {
+      "ligne": "9035",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Relaisausgang QX5 //FUJITSU",
+      "type_bsb": "VT_ONOFF",
+      "macro": "STR9035"
+    },
+    "0x509f6": {
+      "ligne": "9050",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Zustand Multifunktionales Relais (QX21 Modul 1)",
+      "type_bsb": "VT_ONOFF",
+      "macro": "S9050_0"
+    },
+    "0x509f7": {
+      "ligne": "9051",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Zustand Multifunktionales Relais (QX22 Modul 1)",
+      "type_bsb": "VT_ONOFF",
+      "macro": "S9051_0"
+    },
+    "0x509f8": {
+      "ligne": "9052",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Zustand Multifunktionales Relais (QX23 Modul 1)",
+      "type_bsb": "VT_ONOFF",
+      "macro": "S9052_0"
+    },
+    "0x509f9": {
+      "ligne": "9053",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Zustand Multifunktionales Relais (QX21 Modul 2)",
+      "type_bsb": "VT_ONOFF",
+      "macro": "S9053_0"
+    },
+    "0x509fa": {
+      "ligne": "9054",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Zustand Multifunktionales Relais (QX22 Modul 2)",
+      "type_bsb": "VT_ONOFF",
+      "macro": "S9054_0"
+    },
+    "0x509fb": {
+      "ligne": "9055",
+      "source": "now",
+      "libelle_fr": "",
+      "libelle_de": "Zustand Multifunktionales Relais (QX23 Modul 2)",
+      "type_bsb": "VT_ONOFF",
+      "macro": "S9055_0"
+    },
+    "0x51225": {
+      "ligne": "9071",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Relaisausgang QX31",
+      "type_bsb": "VT_ONOFF",
+      "macro": "STR9071"
+    },
+    "0x51226": {
+      "ligne": "9072",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Relaisausgang QX32",
+      "type_bsb": "VT_ONOFF",
+      "macro": "STR9072"
+    },
+    "0x51227": {
+      "ligne": "9073",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Relaisausgang QX33",
+      "type_bsb": "VT_ONOFF",
+      "macro": "STR9073"
+    },
+    "0x51228": {
+      "ligne": "9074",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "Relaisausgang QX34",
+      "type_bsb": "VT_ONOFF",
+      "macro": "STR9074"
+    },
+    "0x51229": {
+      "ligne": "9075",
+      "source": "v2.2.3",
+      "libelle_fr": "",
+      "libelle_de": "[0] - Diagnose Verbraucher - Relaisausgang QX35 //FUJITSU",
+      "type_bsb": "VT_ONOFF",
+      "macro": "STR9075"
+    }
+  }
+}

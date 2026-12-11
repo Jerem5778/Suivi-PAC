@@ -1,0 +1,77 @@
+/**
+ * =====================================================================
+ *  Index_style.css - Styles propres à la page d'accueil (public/index.php)
+ *
+ *  La page d'accueil ne garde QUE l'import des mails et des fichiers
+ *  dans la base : les classes
+ *  utilitaires (Cache, Affiche), le message bloquant (Blocage_Journal),
+ *  l'animation de chargement et le bilan des opérations longues sont
+ *  déclarés dans les feuilles partagées (Global_style.css,
+ *  Loader_style.css) — seuls restent ici les styles propres à la
+ *  présentation des formulaires d'import de CETTE page.
+ * ===================================================================== */
+
+/* =====================================================================
+ *  Carte des formulaires : le bloc d'import est un panneau de la charte
+ * ===================================================================== */
+
+/* Les messages d'erreur d'extension / de format ne prennent pas toute la
+   largeur de la carte : texte resserré, couleur d'alerte */
+#Formulaires form p {
+    margin: 6px 0;
+}
+
+/* Messages d'erreur sur les fichiers : mise en valeur par la couleur
+   d'alerte (la classe Affiche / Cache gère leur visibilité) */
+p.Affiche {
+    color: var(--alerte);
+    font-weight: 600;
+}
+
+/* État de l'import : grille à deux colonnes —
+   les étiquettes forment leur propre colonne (colonne 1), toutes les VALEURS
+   commencent au même endroit (colonne 2, alignée à gauche) : le chemin et
+   les comptes sont alignés verticalement entre eux ; aucune ligne, aucun
+   fond, juste deux colonnes espacées */
+.Infos_Import {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    column-gap: 28px;
+    row-gap: 7px;
+    margin: 10px 0;
+    align-items: center;
+}
+
+/* Chaque ligne ne sert qu'à grouper étiquette + valeur : ses enfants sont
+   distribués directement dans les colonnes de la grille (display: contents) */
+.Info_Ligne {
+    display: contents;
+}
+
+.Info_Libelle {
+    color: var(--texte-discret);
+    white-space: nowrap;
+}
+
+.Info_Valeur {
+    text-align: left;
+    margin: 0;
+}
+
+.Info_Valeur .Badge {
+    margin-right: 6px;
+}
+
+/* Badges d'état de l'import : succès en vert, échec en rouge (le badge
+   neutre des compteurs vient du composant Badge du socle) */
+.Badge_Ok {
+    background: var(--ok);
+    border-color: transparent;
+    color: #ffffff;
+}
+
+.Badge_Nok {
+    background: var(--erreur);
+    border-color: transparent;
+    color: #ffffff;
+}

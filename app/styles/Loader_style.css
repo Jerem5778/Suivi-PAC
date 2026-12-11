@@ -1,0 +1,159 @@
+/**
+ * =====================================================================
+ *  Loader_style.css - Styles de l'animation de chargement et du flux
+ *  d'événements des opérations longues
+ *
+ *  Ce fichier regroupe les styles PARTAGÉS par toutes les pages qui
+ *  lancent une opération avec animation d'attente (index, pages de
+ *  paramétrage des graphes, page Sauvegarde des paramètres) :
+ *  - le loader (double bordure animée en rotation continue) ;
+ *  - la zone d'animation pilotée par Loading_script.js (texte, barre de
+ *    progression, bouton « Arrêter ») ;
+ *  - le bilan de fin d'opération (div Resultat_operation).
+ *
+ *  Les couleurs suivent la charte : variables CSS de Global_style.css,
+ *    identiques dans les deux thèmes.
+ * =====================================================================
+ */
+
+/* =====================================================================
+ *  Loader (animation de chargement)
+ * ===================================================================== */
+
+/* Anneau de chargement : bordure supérieure visible, rotation continue */
+.loader {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: inline-block;
+  border-top: 4px solid var(--accent);
+  border-right: 4px solid transparent;
+  box-sizing: border-box;
+  animation: rotation 1s linear infinite;
+}
+
+/* Deuxième bordure pour l'effet de rotation inverse */
+.loader::after {
+  content: '';
+  box-sizing: border-box;
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border-left: 4px solid var(--accent);
+  border-bottom: 4px solid transparent;
+  animation: rotation 0.5s linear infinite reverse;
+}
+
+/* =====================================================================
+ *  Keyframes de l'animation
+ * ===================================================================== */
+
+@keyframes rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* =====================================================================
+ *  Zone d'animation (div Animation_chargement, pilotée par
+ *  Loading_script.js : display none -> flex pendant l'opération)
+ * ===================================================================== */
+
+/* Div globale de l'animation : masquée à l'origine, le script passe son
+   display de none à flex */
+#Animation_chargement {
+    display: none;
+}
+
+/* =====================================================================
+ *  Barre de progression des opérations longues (importation des mails,
+ *  inventaire des paramètres)
+ * ===================================================================== */
+
+/* Zone contenant la barre de progression et son texte : largeur fixe mais
+   TOUJOURS centrée par marges automatiques,
+   indépendamment du mode d'affichage posé par Loading_script.js */
+#zone_progression {
+    display: none;
+    margin-top: 25px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 500px;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+/* Conteneur de la barre de progression : fond discret, bord net. Le
+   conteneur porte LUI-MÊME le centrage (max-width + marges automatiques) :
+   la barre reste centrée sur l'axe de la
+   zone quelle que soit la largeur effective de son parent */
+.Barre_Progression_Conteneur {
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    border: 1px solid var(--bordure);
+    height: 26px;
+    border-radius: 999px;
+    overflow: hidden;
+    background: var(--fond-survol);
+}
+
+/* Barre de progression : sa largeur est pilotée par Loading_script.js */
+#barre_progression {
+    width: 0%;
+    height: 100%;
+    background: var(--accent);
+    transition: width 0.2s ease;
+}
+
+/* Texte de progression (fait / total, pourcentage) */
+#texte_progression {
+    text-align: center;
+    color: var(--texte-discret);
+}
+
+/* =====================================================================
+ *  Bouton « Arrêter » (inventaire uniquement : l'import des mails ne
+ *  peut pas être interrompu)
+ * ===================================================================== */
+
+/* Zone du bouton « Arrêter » et de ses explications : la zone SEULE
+   est centrée dans la colonne d'animation,
+   le bouton puis le texte forment une colonne centrée comme le loader */
+#zone_arret {
+    display: none;
+    margin-top: 25px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+#zone_arret .Precisions_Arret {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Explications du fonctionnement de l'arrêt */
+.Precisions_Arret {
+    font-size: 0.85em;
+    color: var(--texte-discret);
+    max-width: 500px;
+}
+
+/* =====================================================================
+ *  Bilan de l'opération en cours : rempli par le flux d'événements,
+ *  affiché à la place de l'animation une fois terminé
+ * ===================================================================== */
+
+#Resultat_operation {
+    display: none;
+    padding: 20px;
+    max-width: var(--largeur-contenu);
+    margin: 0 auto;
+}

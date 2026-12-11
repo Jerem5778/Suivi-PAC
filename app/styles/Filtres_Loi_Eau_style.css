@@ -1,0 +1,69 @@
+/**
+ * =====================================================================
+ *  Filtres_Loi_Eau_style.css - Styles de la page des filtres du graphe loi d'eau
+ *
+ *  Styles de la page dédiée (Filtres_Loi_Eau.php) où l'utilisateur
+ *  compose librement les filtres du nuage de points. Une ligne par filtre dans
+ *  un tableau, boutons de gestion des recettes, message d'information ou
+ *  d'alerte. Le fond sombre et les polices viennent de Global_style.css.
+ * =====================================================================
+ */
+
+/* Message d'une action (information ou alerte) */
+.Affiche.Info                               { color: var(--ok); }
+.Affiche.Alerte                             { color: var(--alerte); font-weight: bold; }
+
+/* Résumé de la recette active, toujours visible en haut de page */
+.Resume_Recette_Active                      { border: 1px solid var(--bordure-fine); background-color: var(--fond-carte); border-radius: var(--rayon); padding: 8px 12px; max-width: 900px; }
+
+/* Titres de section (gestion des recettes, filtres) */
+h2                                          { font-size: 1.3em; border-bottom: 1px solid var(--bordure); padding-bottom: 4px; margin-top: 1.2em; }
+
+/* =====================================================================
+ *  Zone des filtres : aide AU-DESSUS du tableau, sur toute la largeur.
+ *  Le bloc d'aide est rendu AVANT le tableau dans le HTML, l'ordre suit
+ *  directement le flux de la page
+ * ===================================================================== */
+
+/* Aide et tableau partagent la MÊME largeur :
+   le conteneur fait 100 % de la page, l'aide (bloc) et le tableau
+   (width: 100 %) occupent chacun toute cette largeur — aucune dépendance
+   à la largeur naturelle du tableau, les deux bords sont toujours alignés */
+.Conteneur_Filtres                        { width: 100%; }
+.Aide_Filtres                             { margin: 0 0 12px 0; padding: 10px 14px; border: 1px solid var(--bordure-fine); background-color: var(--fond-carte); border-radius: var(--rayon); font-size: 0.92em; box-sizing: border-box; }
+.Aide_Filtres h3                          { margin: 0 0 8px; font-size: 1em; border-bottom: 1px solid var(--bordure); padding-bottom: 4px; }
+.Aide_Filtres ul                          { margin: 0; padding-left: 18px; }
+.Aide_Filtres li                          { margin: 4px 0; }
+
+/* Écrans étroits : police de l'aide légèrement réduite */
+@media (max-width: 950px) {
+        .Aide_Filtres                     { font-size: 0.85em; }
+}
+
+/* Tableau des filtres : une ligne par filtre */
+.Table_Filtres                              { width: 100%; border-collapse: collapse; margin: 10px 0; }
+.Table_Filtres th, .Table_Filtres td        { border: 1px solid var(--bordure); padding: 6px 10px; text-align: left; vertical-align: top; }
+.Table_Filtres th                           { background-color: var(--fond-survol); }
+.Table_Filtres .Case_Actif                  { text-align: center; }
+.Table_Filtres hr                           { display: none; }
+
+/* Aucune distinction visuelle statique des lignes actives / inactives :
+   le rendu suit la recette enregistrée au chargement, pas les clics sur
+   les cases — la case « Actif » cochée est le seul repère */
+
+/* Composants des paramètres d'un filtre */
+.Mode_Liste label, .Valeurs_Liste label     { margin-right: 14px; white-space: nowrap; }
+.Table_Filtres .Case_Mode                  { white-space: nowrap; }    /* Colonne Mode : radios inclus / exclu, vide pour les autres types de filtres */
+.Valeurs_Liste                              { display: inline-block; max-width: 640px; }
+.Precision                                  { color: var(--texte-discret); font-size: 0.85em; }
+
+/* Boutons de gestion des recettes */
+/* Boutons de la page : composants de la charte — variables CSS
+   de Global_style.css, identiques dans les deux thèmes */
+button                                      { padding: 5px 14px; margin-right: 8px; background-color: var(--fond-carte); color: var(--texte); border: 1px solid var(--bordure); border-radius: var(--rayon-faible); font-size: 0.95em; cursor: pointer; }
+button:hover                                { background-color: var(--fond-survol); }
+button.Bouton_Principal                     { background-color: var(--accent); border-color: transparent; color: var(--texte-sur-accent); font-weight: bold; }
+button.Bouton_Principal:hover               { background-color: var(--accent-fonce); }
+button.Bouton_Danger                        { background-color: var(--erreur); border-color: transparent; color: #ffffff; }
+button.Bouton_Danger:hover                  { opacity: 0.85; }
+button:disabled                             { opacity: 0.5; cursor: not-allowed; }

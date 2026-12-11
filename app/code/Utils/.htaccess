@@ -1,0 +1,4 @@
+# Issue #20 (audit de sécurité) : les fichiers de ce répertoire sont des
+# bibliothèques incluses par les pages de l'application — ils ne produisent
+# aucune page et ne doivent JAMAIS être appelés directement par URL.
+Require all denied

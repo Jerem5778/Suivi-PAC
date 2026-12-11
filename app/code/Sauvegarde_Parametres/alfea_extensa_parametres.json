@@ -1,0 +1,2646 @@
+{
+  "document": "Pompe à chaleur alféa extensa duo - Notice d’installation et de mise en service 1435 - FR",
+  "source": "Extraction fondée exclusivement sur le document fourni, section 3.4.3, pages 34 à 44.",
+  "parametres": [
+    {
+      "identifiant": 1,
+      "section": "Heure et date",
+      "niveau": "U",
+      "fonction": "Heures / minutes",
+      "plage_reglage_ou_affichage": "00:00... 23:59",
+      "increment_reglage": "1",
+      "reglage_base": "--:--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 2,
+      "section": "Heure et date",
+      "niveau": "U",
+      "fonction": "Jour / Mois",
+      "plage_reglage_ou_affichage": "01.01... 31.12",
+      "increment_reglage": "1",
+      "reglage_base": "--.--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 3,
+      "section": "Heure et date",
+      "niveau": "U",
+      "fonction": "Année",
+      "plage_reglage_ou_affichage": "1900... 2099",
+      "increment_reglage": "1",
+      "reglage_base": "----",
+      "commentaire": null
+    },
+    {
+      "identifiant": 5,
+      "section": "Heure et date",
+      "niveau": "S",
+      "fonction": "Début heure d'été (Jour / Mois)",
+      "plage_reglage_ou_affichage": "01.01... 31.12",
+      "increment_reglage": "1",
+      "reglage_base": "25.03",
+      "commentaire": "Le changement d'heure apparaîtra à 3h00 le premier dimanche après la date réglée."
+    },
+    {
+      "identifiant": 6,
+      "section": "Heure et date",
+      "niveau": "S",
+      "fonction": "Fin heure d'été (Jour / Mois)",
+      "plage_reglage_ou_affichage": "01.01... 31.12",
+      "increment_reglage": "1",
+      "reglage_base": "25.10",
+      "commentaire": "Le changement d'heure apparaîtra à 3h00 le premier dimanche après la date réglée."
+    },
+    {
+      "identifiant": 20,
+      "section": "Interface utilisateur",
+      "niveau": "U",
+      "fonction": "Langue",
+      "plage_reglage_ou_affichage": "English, Français, Italiano, Nederlands...",
+      "increment_reglage": null,
+      "reglage_base": "Français",
+      "commentaire": null
+    },
+    {
+      "identifiant": 22,
+      "section": "Interface utilisateur",
+      "niveau": "S",
+      "fonction": "Info",
+      "plage_reglage_ou_affichage": "Temporaire, Permanent",
+      "increment_reglage": null,
+      "reglage_base": "Temporaire",
+      "commentaire": null
+    },
+    {
+      "identifiant": 26,
+      "section": "Interface utilisateur",
+      "niveau": "S",
+      "fonction": "Verrouillage exploitation",
+      "plage_reglage_ou_affichage": "Arrêt, Marche",
+      "increment_reglage": null,
+      "reglage_base": "Arrêt",
+      "commentaire": null
+    },
+    {
+      "identifiant": 27,
+      "section": "Interface utilisateur",
+      "niveau": "S",
+      "fonction": "Verrouillage programmation",
+      "plage_reglage_ou_affichage": "Arrêt, Marche",
+      "increment_reglage": null,
+      "reglage_base": "Arrêt",
+      "commentaire": null
+    },
+    {
+      "identifiant": 28,
+      "section": "Interface utilisateur",
+      "niveau": "I",
+      "fonction": "Réglage direct Enregistrement...",
+      "plage_reglage_ou_affichage": "...automatique, ...avec confirmation",
+      "increment_reglage": null,
+      "reglage_base": "...avec confirmation",
+      "commentaire": null
+    },
+    {
+      "identifiant": 29,
+      "section": "Interface utilisateur",
+      "niveau": "I",
+      "fonction": "Unité de température\nUnité de pression",
+      "plage_reglage_ou_affichage": "°C - bar, °F - psi",
+      "increment_reglage": null,
+      "reglage_base": "°C - bar",
+      "commentaire": null
+    },
+    {
+      "identifiant": 70,
+      "section": "Interface utilisateur",
+      "niveau": "S",
+      "fonction": "Version du logiciel de l'afficheur",
+      "plage_reglage_ou_affichage": null,
+      "increment_reglage": null,
+      "reglage_base": null,
+      "commentaire": null
+    },
+    {
+      "identifiant": 500,
+      "section": "Programme horaire chauffage, circuit 1",
+      "niveau": "U",
+      "fonction": "Présélection (jour / semaine)",
+      "plage_reglage_ou_affichage": "Lun-Dim, Lun-Ven, Sam-Dim, Lundi, ... , Samedi, Dimanche",
+      "increment_reglage": null,
+      "reglage_base": "Lun-Dim",
+      "commentaire": null
+    },
+    {
+      "identifiant": 501,
+      "section": "Programme horaire chauffage, circuit 1",
+      "niveau": "U",
+      "fonction": "1ère phase En service (début)",
+      "plage_reglage_ou_affichage": "00:00... --:--",
+      "increment_reglage": "10 min",
+      "reglage_base": "6:00",
+      "commentaire": null
+    },
+    {
+      "identifiant": 502,
+      "section": "Programme horaire chauffage, circuit 1",
+      "niveau": "U",
+      "fonction": "1ère phase Hors service (fin)",
+      "plage_reglage_ou_affichage": "00:00... --:--",
+      "increment_reglage": "10 min",
+      "reglage_base": "22:00",
+      "commentaire": null
+    },
+    {
+      "identifiant": 503,
+      "section": "Programme horaire chauffage, circuit 1",
+      "niveau": "U",
+      "fonction": "2ème phase En service (début)",
+      "plage_reglage_ou_affichage": "00:00... --:--",
+      "increment_reglage": "10 min",
+      "reglage_base": "--:--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 504,
+      "section": "Programme horaire chauffage, circuit 1",
+      "niveau": "U",
+      "fonction": "2ème phase Hors service (fin)",
+      "plage_reglage_ou_affichage": "00:00... --:--",
+      "increment_reglage": "10 min",
+      "reglage_base": "--:--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 505,
+      "section": "Programme horaire chauffage, circuit 1",
+      "niveau": "U",
+      "fonction": "3ème phase En service (début)",
+      "plage_reglage_ou_affichage": "00:00... --:--",
+      "increment_reglage": "10 min",
+      "reglage_base": "--:--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 506,
+      "section": "Programme horaire chauffage, circuit 1",
+      "niveau": "U",
+      "fonction": "3ème phase Hors service (fin)",
+      "plage_reglage_ou_affichage": "00:00... --:--",
+      "increment_reglage": "10 min",
+      "reglage_base": "--:--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 515,
+      "section": "Programme horaire chauffage, circuit 1",
+      "niveau": "U",
+      "fonction": "Copier",
+      "plage_reglage_ou_affichage": null,
+      "increment_reglage": null,
+      "reglage_base": null,
+      "commentaire": null
+    },
+    {
+      "identifiant": 516,
+      "section": "Programme horaire chauffage, circuit 1",
+      "niveau": "U",
+      "fonction": "Valeurs standard",
+      "plage_reglage_ou_affichage": "Non, Oui",
+      "increment_reglage": null,
+      "reglage_base": "Non",
+      "commentaire": "Oui + OK : Les valeurs standard, mémorisées dans le régulateur, remplacent et annulent les programmes de chauffe personnalisés. Vos réglages personnalisés sont alors perdus."
+    },
+    {
+      "identifiant": 520,
+      "section": "Programme horaire chauffage, circuit 2",
+      "niveau": "U",
+      "fonction": "Présélection (jour / semaine)",
+      "plage_reglage_ou_affichage": "Lun-Dim, Lun-Ven, Sam-Dim, Lundi, ... , Samedi, Dimanche",
+      "increment_reglage": null,
+      "reglage_base": "Lun-Dim",
+      "commentaire": "N’apparaît que si l’installation est composée de 2 circuits de chauffe (option kit 2 circuits)."
+    },
+    {
+      "identifiant": 521,
+      "section": "Programme horaire chauffage, circuit 2",
+      "niveau": "U",
+      "fonction": "1ère phase En service (début)",
+      "plage_reglage_ou_affichage": "00:00... --:--",
+      "increment_reglage": "10 min",
+      "reglage_base": "6:00",
+      "commentaire": "N’apparaît que si l’installation est composée de 2 circuits de chauffe (option kit 2 circuits)."
+    },
+    {
+      "identifiant": 522,
+      "section": "Programme horaire chauffage, circuit 2",
+      "niveau": "U",
+      "fonction": "1ère phase Hors service (fin)",
+      "plage_reglage_ou_affichage": "00:00... --:--",
+      "increment_reglage": "10 min",
+      "reglage_base": "22:00",
+      "commentaire": "N’apparaît que si l’installation est composée de 2 circuits de chauffe (option kit 2 circuits)."
+    },
+    {
+      "identifiant": 523,
+      "section": "Programme horaire chauffage, circuit 2",
+      "niveau": "U",
+      "fonction": "2ème phase En service (début)",
+      "plage_reglage_ou_affichage": "00:00... --:--",
+      "increment_reglage": "10 min",
+      "reglage_base": "--:--",
+      "commentaire": "N’apparaît que si l’installation est composée de 2 circuits de chauffe (option kit 2 circuits)."
+    },
+    {
+      "identifiant": 524,
+      "section": "Programme horaire chauffage, circuit 2",
+      "niveau": "U",
+      "fonction": "2ème phase Hors service (fin)",
+      "plage_reglage_ou_affichage": "00:00... --:--",
+      "increment_reglage": "10 min",
+      "reglage_base": "--:--",
+      "commentaire": "N’apparaît que si l’installation est composée de 2 circuits de chauffe (option kit 2 circuits)."
+    },
+    {
+      "identifiant": 525,
+      "section": "Programme horaire chauffage, circuit 2",
+      "niveau": "U",
+      "fonction": "3ème phase En service (début)",
+      "plage_reglage_ou_affichage": "00:00... --:--",
+      "increment_reglage": "10 min",
+      "reglage_base": "--:--",
+      "commentaire": "N’apparaît que si l’installation est composée de 2 circuits de chauffe (option kit 2 circuits)."
+    },
+    {
+      "identifiant": 526,
+      "section": "Programme horaire chauffage, circuit 2",
+      "niveau": "U",
+      "fonction": "3ème phase Hors service (fin)",
+      "plage_reglage_ou_affichage": "00:00... --:--",
+      "increment_reglage": "10 min",
+      "reglage_base": "--:--",
+      "commentaire": "N’apparaît que si l’installation est composée de 2 circuits de chauffe (option kit 2 circuits)."
+    },
+    {
+      "identifiant": 535,
+      "section": "Programme horaire chauffage, circuit 2",
+      "niveau": "U",
+      "fonction": "Copier",
+      "plage_reglage_ou_affichage": null,
+      "increment_reglage": null,
+      "reglage_base": null,
+      "commentaire": "N’apparaît que si l’installation est composée de 2 circuits de chauffe (option kit 2 circuits)."
+    },
+    {
+      "identifiant": 536,
+      "section": "Programme horaire chauffage, circuit 2",
+      "niveau": "U",
+      "fonction": "Valeurs standard",
+      "plage_reglage_ou_affichage": "Non, Oui",
+      "increment_reglage": null,
+      "reglage_base": "Non",
+      "commentaire": "N’apparaît que si l’installation est composée de 2 circuits de chauffe (option kit 2 circuits). Oui + OK : Les valeurs standard, mémorisées dans le régulateur, remplacent et annulent les programmes de chauffe personnalisés. Vos réglages personnalisés sont alors perdus."
+    },
+    {
+      "identifiant": 560,
+      "section": "Programme horaire 4 / ECS",
+      "niveau": "U",
+      "fonction": "Présélection (jour / semaine)",
+      "plage_reglage_ou_affichage": "Lun-Dim, Lun-Ven, Sam-Dim, Lundi, ... , Samedi, Dimanche",
+      "increment_reglage": null,
+      "reglage_base": "Lun-Dim",
+      "commentaire": null
+    },
+    {
+      "identifiant": 561,
+      "section": "Programme horaire 4 / ECS",
+      "niveau": "U",
+      "fonction": "1ère phase En service (début)",
+      "plage_reglage_ou_affichage": "00:00... --:--",
+      "increment_reglage": "10 min",
+      "reglage_base": "00:00",
+      "commentaire": null
+    },
+    {
+      "identifiant": 562,
+      "section": "Programme horaire 4 / ECS",
+      "niveau": "U",
+      "fonction": "1ère phase Hors service (fin)",
+      "plage_reglage_ou_affichage": "00:00... --:--",
+      "increment_reglage": "10 min",
+      "reglage_base": "05:00",
+      "commentaire": null
+    },
+    {
+      "identifiant": 563,
+      "section": "Programme horaire 4 / ECS",
+      "niveau": "U",
+      "fonction": "2ème phase En service (début)",
+      "plage_reglage_ou_affichage": "00:00... --:--",
+      "increment_reglage": "10 min",
+      "reglage_base": "14:30",
+      "commentaire": null
+    },
+    {
+      "identifiant": 564,
+      "section": "Programme horaire 4 / ECS",
+      "niveau": "U",
+      "fonction": "2ème phase Hors service (fin)",
+      "plage_reglage_ou_affichage": "00:00... --:--",
+      "increment_reglage": "10 min",
+      "reglage_base": "17:00",
+      "commentaire": null
+    },
+    {
+      "identifiant": 565,
+      "section": "Programme horaire 4 / ECS",
+      "niveau": "U",
+      "fonction": "3ème phase En service (début)",
+      "plage_reglage_ou_affichage": "00:00... --:--",
+      "increment_reglage": "10 min",
+      "reglage_base": "--:--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 566,
+      "section": "Programme horaire 4 / ECS",
+      "niveau": "U",
+      "fonction": "3ème phase Hors service (fin)",
+      "plage_reglage_ou_affichage": "00:00... --:--",
+      "increment_reglage": "10 min",
+      "reglage_base": "--:--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 575,
+      "section": "Programme horaire 4 / ECS",
+      "niveau": "U",
+      "fonction": "Copier",
+      "plage_reglage_ou_affichage": null,
+      "increment_reglage": null,
+      "reglage_base": null,
+      "commentaire": null
+    },
+    {
+      "identifiant": 576,
+      "section": "Programme horaire 4 / ECS",
+      "niveau": "U",
+      "fonction": "Valeurs standard",
+      "plage_reglage_ou_affichage": "Non, Oui",
+      "increment_reglage": null,
+      "reglage_base": "Non",
+      "commentaire": "Oui + OK : Les valeurs standard, mémorisées dans le régulateur, remplacent et annulent les programmes de chauffe personnalisés. Vos réglages personnalisés sont alors perdus."
+    },
+    {
+      "identifiant": 600,
+      "section": "Programme horaire 5 / Rafraîchissement",
+      "niveau": "U",
+      "fonction": "Présélection (jour / semaine)",
+      "plage_reglage_ou_affichage": "Lun-Dim, Lun-Ven, Sam-Dim, Lundi, ... , Samedi, Dimanche",
+      "increment_reglage": null,
+      "reglage_base": "Lun-Dim",
+      "commentaire": "N’apparaît que si l’installation est équipée du kit rafraîchissement."
+    },
+    {
+      "identifiant": 601,
+      "section": "Programme horaire 5 / Rafraîchissement",
+      "niveau": "U",
+      "fonction": "1ère phase En service (début)",
+      "plage_reglage_ou_affichage": "00:00... --:--",
+      "increment_reglage": "10 min",
+      "reglage_base": "8:00",
+      "commentaire": "N’apparaît que si l’installation est équipée du kit rafraîchissement."
+    },
+    {
+      "identifiant": 602,
+      "section": "Programme horaire 5 / Rafraîchissement",
+      "niveau": "U",
+      "fonction": "1ère phase Hors service (fin)",
+      "plage_reglage_ou_affichage": "00:00... --:--",
+      "increment_reglage": "10 min",
+      "reglage_base": "20:00",
+      "commentaire": "N’apparaît que si l’installation est équipée du kit rafraîchissement."
+    },
+    {
+      "identifiant": 603,
+      "section": "Programme horaire 5 / Rafraîchissement",
+      "niveau": "U",
+      "fonction": "2ème phase En service (début)",
+      "plage_reglage_ou_affichage": "00:00... --:--",
+      "increment_reglage": "10 min",
+      "reglage_base": "--:--",
+      "commentaire": "N’apparaît que si l’installation est équipée du kit rafraîchissement."
+    },
+    {
+      "identifiant": 604,
+      "section": "Programme horaire 5 / Rafraîchissement",
+      "niveau": "U",
+      "fonction": "2ème phase Hors service (fin)",
+      "plage_reglage_ou_affichage": "00:00... --:--",
+      "increment_reglage": "10 min",
+      "reglage_base": "--:--",
+      "commentaire": "N’apparaît que si l’installation est équipée du kit rafraîchissement."
+    },
+    {
+      "identifiant": 605,
+      "section": "Programme horaire 5 / Rafraîchissement",
+      "niveau": "U",
+      "fonction": "3ème phase En service (début)",
+      "plage_reglage_ou_affichage": "00:00... --:--",
+      "increment_reglage": "10 min",
+      "reglage_base": "--:--",
+      "commentaire": "N’apparaît que si l’installation est équipée du kit rafraîchissement."
+    },
+    {
+      "identifiant": 606,
+      "section": "Programme horaire 5 / Rafraîchissement",
+      "niveau": "U",
+      "fonction": "3ème phase Hors service (fin)",
+      "plage_reglage_ou_affichage": "00:00... --:--",
+      "increment_reglage": "10 min",
+      "reglage_base": "--:--",
+      "commentaire": "N’apparaît que si l’installation est équipée du kit rafraîchissement."
+    },
+    {
+      "identifiant": 615,
+      "section": "Programme horaire 5 / Rafraîchissement",
+      "niveau": "U",
+      "fonction": "Copier",
+      "plage_reglage_ou_affichage": null,
+      "increment_reglage": null,
+      "reglage_base": null,
+      "commentaire": "N’apparaît que si l’installation est équipée du kit rafraîchissement."
+    },
+    {
+      "identifiant": 616,
+      "section": "Programme horaire 5 / Rafraîchissement",
+      "niveau": "U",
+      "fonction": "Valeurs standard",
+      "plage_reglage_ou_affichage": "Non, Oui",
+      "increment_reglage": null,
+      "reglage_base": "Non",
+      "commentaire": "N’apparaît que si l’installation est équipée du kit rafraîchissement. Oui + OK : Les valeurs standard, mémorisées dans le régulateur, remplacent et annulent les programmes de chauffe personnalisés. Vos réglages personnalisés sont alors perdus."
+    },
+    {
+      "identifiant": 641,
+      "section": "Vacances, Circuit 1",
+      "niveau": "U",
+      "fonction": "Présélection",
+      "plage_reglage_ou_affichage": "Période 1 à 8",
+      "increment_reglage": null,
+      "reglage_base": "Période 1",
+      "commentaire": "Pour que le programme vacances soit actif, le mode de chauffe doit être sur AUTO."
+    },
+    {
+      "identifiant": 642,
+      "section": "Vacances, Circuit 1",
+      "niveau": "U",
+      "fonction": "Date de début de vacances (Jour / Mois)",
+      "plage_reglage_ou_affichage": "01.01... 31.12",
+      "increment_reglage": "1",
+      "reglage_base": "--.--",
+      "commentaire": "Pour que le programme vacances soit actif, le mode de chauffe doit être sur AUTO."
+    },
+    {
+      "identifiant": 643,
+      "section": "Vacances, Circuit 1",
+      "niveau": "U",
+      "fonction": "Date de fin de vacances (Jour / Mois)",
+      "plage_reglage_ou_affichage": "01.01... 31.12",
+      "increment_reglage": "1",
+      "reglage_base": "--.--",
+      "commentaire": "Pour que le programme vacances soit actif, le mode de chauffe doit être sur AUTO."
+    },
+    {
+      "identifiant": 648,
+      "section": "Vacances, Circuit 1",
+      "niveau": "U",
+      "fonction": "Régime du chauffage pendant les vacances",
+      "plage_reglage_ou_affichage": "Protection hors-gel, Réduit",
+      "increment_reglage": null,
+      "reglage_base": "Protection hors-gel",
+      "commentaire": "Pour que le programme vacances soit actif, le mode de chauffe doit être sur AUTO."
+    },
+    {
+      "identifiant": 651,
+      "section": "Vacances, Circuit 2",
+      "niveau": "U",
+      "fonction": "Présélection",
+      "plage_reglage_ou_affichage": "Période 1 à 8",
+      "increment_reglage": null,
+      "reglage_base": "Période 1",
+      "commentaire": "Pour que le programme vacances soit actif, le mode de chauffe doit être sur AUTO. N’apparaît que si l’installation est composée de 2 circuits de chauffe (option kit 2 circuits)."
+    },
+    {
+      "identifiant": 652,
+      "section": "Vacances, Circuit 2",
+      "niveau": "U",
+      "fonction": "Date de début de vacances (Jour / Mois)",
+      "plage_reglage_ou_affichage": "01.01... 31.12",
+      "increment_reglage": "1",
+      "reglage_base": null,
+      "commentaire": "Pour que le programme vacances soit actif, le mode de chauffe doit être sur AUTO. N’apparaît que si l’installation est composée de 2 circuits de chauffe (option kit 2 circuits)."
+    },
+    {
+      "identifiant": 653,
+      "section": "Vacances, Circuit 2",
+      "niveau": "U",
+      "fonction": "Date de fin de vacances (Jour / Mois)",
+      "plage_reglage_ou_affichage": "01.01... 31.12",
+      "increment_reglage": "1",
+      "reglage_base": null,
+      "commentaire": "Pour que le programme vacances soit actif, le mode de chauffe doit être sur AUTO. N’apparaît que si l’installation est composée de 2 circuits de chauffe (option kit 2 circuits)."
+    },
+    {
+      "identifiant": 658,
+      "section": "Vacances, Circuit 2",
+      "niveau": "U",
+      "fonction": "Régime du chauffage pendant les vacances",
+      "plage_reglage_ou_affichage": "Protection hors-gel, Réduit",
+      "increment_reglage": null,
+      "reglage_base": "Protection hors-gel",
+      "commentaire": "Pour que le programme vacances soit actif, le mode de chauffe doit être sur AUTO. N’apparaît que si l’installation est composée de 2 circuits de chauffe (option kit 2 circuits)."
+    },
+    {
+      "identifiant": 710,
+      "section": "Réglage de chauffage, circuit 1",
+      "niveau": "U",
+      "fonction": "Consigne de température d'ambiance de confort",
+      "plage_reglage_ou_affichage": "Température réduite… Consigne confort max.",
+      "increment_reglage": "0,5 °C",
+      "reglage_base": "20 °C",
+      "commentaire": null
+    },
+    {
+      "identifiant": 712,
+      "section": "Réglage de chauffage, circuit 1",
+      "niveau": "U",
+      "fonction": "Consigne de température d'ambiance réduite",
+      "plage_reglage_ou_affichage": "Température hors-gel… Température confort",
+      "increment_reglage": "0,5 °C",
+      "reglage_base": "19 °C",
+      "commentaire": null
+    },
+    {
+      "identifiant": 714,
+      "section": "Réglage de chauffage, circuit 1",
+      "niveau": "U",
+      "fonction": "Consigne de température ambiante \"hors-gel\"",
+      "plage_reglage_ou_affichage": "4 °C… Température réduite",
+      "increment_reglage": "0,5 °C",
+      "reglage_base": "8 °C",
+      "commentaire": null
+    },
+    {
+      "identifiant": 716,
+      "section": "Réglage de chauffage, circuit 1",
+      "niveau": "S",
+      "fonction": "Consigne confort maximum",
+      "plage_reglage_ou_affichage": "Température confort... 35 °C",
+      "increment_reglage": "1 °C",
+      "reglage_base": "28 °C",
+      "commentaire": null
+    },
+    {
+      "identifiant": 720,
+      "section": "Réglage de chauffage, circuit 1",
+      "niveau": "I",
+      "fonction": "Pente de la courbe de chauffe",
+      "plage_reglage_ou_affichage": "0,1... 4",
+      "increment_reglage": "0,02",
+      "reglage_base": "0,5",
+      "commentaire": null
+    },
+    {
+      "identifiant": 721,
+      "section": "Réglage de chauffage, circuit 1",
+      "niveau": "I",
+      "fonction": "Translation de la courbe de chauffe",
+      "plage_reglage_ou_affichage": "-4,5 °C... 4,5 °C",
+      "increment_reglage": "0,5 °C",
+      "reglage_base": "0 °C",
+      "commentaire": null
+    },
+    {
+      "identifiant": 726,
+      "section": "Réglage de chauffage, circuit 1",
+      "niveau": "I",
+      "fonction": "Adaptation de la courbe de chauffe",
+      "plage_reglage_ou_affichage": "Arrêt, Marche",
+      "increment_reglage": null,
+      "reglage_base": "Arrêt",
+      "commentaire": null
+    },
+    {
+      "identifiant": 730,
+      "section": "Réglage de chauffage, circuit 1",
+      "niveau": "I",
+      "fonction": "Limite de chauffe été/hiver",
+      "plage_reglage_ou_affichage": "8 °C... 30 °C",
+      "increment_reglage": "0,5 °C",
+      "reglage_base": "18 °C",
+      "commentaire": "Lorsque la moyenne des températures extérieures des 24 dernières heures atteint 18 °C le régulateur arrête le chauffage (par mesure d’économie). Pendant le régime d’été, l’afficheur indique « Eco ». Cette fonction n’est active qu’en régime automatique."
+    },
+    {
+      "identifiant": 732,
+      "section": "Réglage de chauffage, circuit 1",
+      "niveau": "S",
+      "fonction": "Limite de chauffe journalière",
+      "plage_reglage_ou_affichage": "-10 °C... 10 °C",
+      "increment_reglage": "1 °C",
+      "reglage_base": "-2 °C",
+      "commentaire": "Cette fonction permet, en inter-saison, de déroger partiellement à la commutation automatique été/hiver. Si on augmente la valeur, la commutation sur le régime d’été est retardée. Si on diminue la valeur, la commutation sur le régime d’été est anticipée. Cette fonction n’est active qu’en régime automatique."
+    },
+    {
+      "identifiant": 740,
+      "section": "Réglage de chauffage, circuit 1",
+      "niveau": "S",
+      "fonction": "Consigne de départ mini (pour ventilo-convecteur)",
+      "plage_reglage_ou_affichage": "8... Consigne de départ max.",
+      "increment_reglage": "1 °C",
+      "reglage_base": "8 °C",
+      "commentaire": null
+    },
+    {
+      "identifiant": 741,
+      "section": "Réglage de chauffage, circuit 1",
+      "niveau": "S",
+      "fonction": "Consigne de départ max.",
+      "plage_reglage_ou_affichage": "Consigne de départ mini... 70 °C",
+      "increment_reglage": "1 °C",
+      "reglage_base": "55 °C",
+      "commentaire": "Plancher chauffant = 50 °C / Radiateurs = 65 °C. Remarque importante : La limitation maximale n’est pas une fonction de sécurité telle que l’exige un chauffage par le sol."
+    },
+    {
+      "identifiant": 750,
+      "section": "Réglage de chauffage, circuit 1",
+      "niveau": "S",
+      "fonction": "Influence de la température ambiante",
+      "plage_reglage_ou_affichage": "1%... 100%",
+      "increment_reglage": "1%",
+      "reglage_base": "50%",
+      "commentaire": "Si l’installation est équipée d’une sonde d’ambiance : cette fonction permet de choisir l’influence de la température ambiante sur la régulation. Si aucune valeur n’est entrée, la régulation se fait que sur la loi d’eau. Si le paramètre est fixé à 100%, la régulation ne se fait que sur la température ambiante."
+    },
+    {
+      "identifiant": 780,
+      "section": "Réglage de chauffage, circuit 1",
+      "niveau": "S",
+      "fonction": "Abaissement accéléré",
+      "plage_reglage_ou_affichage": "Arrêt, Jusque consigne réduite, Jusque hors-gel",
+      "increment_reglage": null,
+      "reglage_base": "Jusque consigne réduite",
+      "commentaire": null
+    },
+    {
+      "identifiant": 790,
+      "section": "Réglage de chauffage, circuit 1",
+      "niveau": "S",
+      "fonction": "Optimisation maximum à l'enclenchement (Anticipation du démarrage pour atteindre la consigne confort)",
+      "plage_reglage_ou_affichage": "0... 360 min",
+      "increment_reglage": "10 min",
+      "reglage_base": "180 min",
+      "commentaire": null
+    },
+    {
+      "identifiant": 791,
+      "section": "Réglage de chauffage, circuit 1",
+      "niveau": "S",
+      "fonction": "Optimisation maximum à la coupure (Anticipation de l'arrêt pour basculer de la consigne confort vers la consigne réduit)",
+      "plage_reglage_ou_affichage": "0... 360 min",
+      "increment_reglage": "10 min",
+      "reglage_base": "60 min",
+      "commentaire": null
+    },
+    {
+      "identifiant": 800,
+      "section": "Réglage de chauffage, circuit 1",
+      "niveau": "S",
+      "fonction": "Début augmentation régime réduit",
+      "plage_reglage_ou_affichage": "-30... 10 °C",
+      "increment_reglage": "1 °C",
+      "reglage_base": "--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 801,
+      "section": "Réglage de chauffage, circuit 1",
+      "niveau": "S",
+      "fonction": "Fin augmentation régime réduit",
+      "plage_reglage_ou_affichage": "-30... 10 °C",
+      "increment_reglage": "1 °C",
+      "reglage_base": "-5 °C",
+      "commentaire": null
+    },
+    {
+      "identifiant": 830,
+      "section": "Réglage de chauffage, circuit 1",
+      "niveau": "S",
+      "fonction": "Surélévation vanne mélangeuse",
+      "plage_reglage_ou_affichage": "0... 50 °C",
+      "increment_reglage": "1 °C",
+      "reglage_base": "0 °C",
+      "commentaire": null
+    },
+    {
+      "identifiant": 834,
+      "section": "Réglage de chauffage, circuit 1",
+      "niveau": "S",
+      "fonction": "Temps course servomoteur",
+      "plage_reglage_ou_affichage": "30... 873 s",
+      "increment_reglage": "1 s",
+      "reglage_base": "240 s",
+      "commentaire": null
+    },
+    {
+      "identifiant": 850,
+      "section": "Réglage de chauffage, circuit 1",
+      "niveau": "I",
+      "fonction": "Séchage contrôlé (de dalle)",
+      "plage_reglage_ou_affichage": null,
+      "increment_reglage": null,
+      "reglage_base": "Arrêt",
+      "commentaire": "Arrêt : interruption anticipée du programme en cours, programme inactif. Autres choix : Chauffage fonctionnel ; Chauffage prêt à l’occupation ; Chauffage fonctionnel + chauffage prêt ; Chauffage prêt + chauffage fonctionnel. Manuel : le mode manuel permet de programmer son propre séchage de dalle. La fonction prend fin automatiquement au bout de 25 jours."
+    },
+    {
+      "identifiant": 851,
+      "section": "Réglage de chauffage, circuit 1",
+      "niveau": "I",
+      "fonction": "Consigne manuelle de séchage de dalle (si ligne 850 = manuel)",
+      "plage_reglage_ou_affichage": "0... 95 °C",
+      "increment_reglage": "1 °C",
+      "reglage_base": "25 °C",
+      "commentaire": "Cette fonction permet de fixer la température de séchage de dalle. Cette température reste fixe. Le programme de séchage de dalle s’arrête automatiquement au bout de 25 jours de fonctionnement."
+    },
+    {
+      "identifiant": 856,
+      "section": "Réglage de chauffage, circuit 1",
+      "niveau": "I",
+      "fonction": "Jour séchage actuel",
+      "plage_reglage_ou_affichage": "0... 32",
+      "increment_reglage": null,
+      "reglage_base": "0",
+      "commentaire": null
+    },
+    {
+      "identifiant": 857,
+      "section": "Réglage de chauffage, circuit 1",
+      "niveau": "I",
+      "fonction": "Jours de séchages terminés",
+      "plage_reglage_ou_affichage": "0... 32",
+      "increment_reglage": null,
+      "reglage_base": "0",
+      "commentaire": null
+    },
+    {
+      "identifiant": 900,
+      "section": "Réglage de chauffage, circuit 1",
+      "niveau": "S",
+      "fonction": "Commutation régime",
+      "plage_reglage_ou_affichage": "Aucun, Mode protection, Réduit, Confort, Automatique",
+      "increment_reglage": "1",
+      "reglage_base": "Mode protection",
+      "commentaire": "Mode de fonctionnement en fin de séchage de dalle."
+    },
+    {
+      "identifiant": 1010,
+      "section": "Réglage du chauffage, circuit 2",
+      "niveau": "U",
+      "fonction": "Consigne de température d'ambiance de confort",
+      "plage_reglage_ou_affichage": "Température réduite… Consigne confort max.",
+      "increment_reglage": "0,5 °C",
+      "reglage_base": "20 °C",
+      "commentaire": "N’apparaît que si l’installation est composée de 2 circuits de chauffe (option kit 2 circuits)."
+    },
+    {
+      "identifiant": 1012,
+      "section": "Réglage du chauffage, circuit 2",
+      "niveau": "U",
+      "fonction": "Consigne de température d'ambiance réduite",
+      "plage_reglage_ou_affichage": "Température hors-gel… Température confort",
+      "increment_reglage": "0,5 °C",
+      "reglage_base": "19 °C",
+      "commentaire": "N’apparaît que si l’installation est composée de 2 circuits de chauffe (option kit 2 circuits)."
+    },
+    {
+      "identifiant": 1014,
+      "section": "Réglage du chauffage, circuit 2",
+      "niveau": "U",
+      "fonction": "Consigne de température ambiante \"hors gel\"",
+      "plage_reglage_ou_affichage": "4 °C… Température réduite",
+      "increment_reglage": "0,5 °C",
+      "reglage_base": "8 °C",
+      "commentaire": "N’apparaît que si l’installation est composée de 2 circuits de chauffe (option kit 2 circuits)."
+    },
+    {
+      "identifiant": 1016,
+      "section": "Réglage du chauffage, circuit 2",
+      "niveau": "S",
+      "fonction": "Consigne confort maximum",
+      "plage_reglage_ou_affichage": "Température confort... 35 °C",
+      "increment_reglage": "1 °C",
+      "reglage_base": "28 °C",
+      "commentaire": "N’apparaît que si l’installation est composée de 2 circuits de chauffe (option kit 2 circuits)."
+    },
+    {
+      "identifiant": 1020,
+      "section": "Réglage du chauffage, circuit 2",
+      "niveau": "I",
+      "fonction": "Pente de la courbe de chauffe",
+      "plage_reglage_ou_affichage": "0,1... 4",
+      "increment_reglage": "0,02",
+      "reglage_base": "0,5",
+      "commentaire": "N’apparaît que si l’installation est composée de 2 circuits de chauffe (option kit 2 circuits)."
+    },
+    {
+      "identifiant": 1021,
+      "section": "Réglage du chauffage, circuit 2",
+      "niveau": "I",
+      "fonction": "Translation de la courbe de chauffe",
+      "plage_reglage_ou_affichage": "-4,5... 4,5 °C",
+      "increment_reglage": "0,5 °C",
+      "reglage_base": "0 °C",
+      "commentaire": "N’apparaît que si l’installation est composée de 2 circuits de chauffe (option kit 2 circuits)."
+    },
+    {
+      "identifiant": 1026,
+      "section": "Réglage du chauffage, circuit 2",
+      "niveau": "S",
+      "fonction": "Adaptation de la courbe de chauffe",
+      "plage_reglage_ou_affichage": "Arrêt, Marche",
+      "increment_reglage": null,
+      "reglage_base": "Arrêt",
+      "commentaire": "N’apparaît que si l’installation est composée de 2 circuits de chauffe (option kit 2 circuits)."
+    },
+    {
+      "identifiant": 1030,
+      "section": "Réglage du chauffage, circuit 2",
+      "niveau": "I",
+      "fonction": "Limite de chauffe été/hiver",
+      "plage_reglage_ou_affichage": "8... 30 °C",
+      "increment_reglage": "0,5 °C",
+      "reglage_base": "18 °C",
+      "commentaire": "N’apparaît que si l’installation est composée de 2 circuits de chauffe (option kit 2 circuits). Lorsque la moyenne des températures extérieures des 24 dernières heures atteint 18 °C le régulateur arrête le chauffage (par mesure d’économie). Pendant le régime d’été, l’afficheur indique « Eco ». Cette fonction n’est active qu’en régime automatique."
+    },
+    {
+      "identifiant": 1032,
+      "section": "Réglage du chauffage, circuit 2",
+      "niveau": "S",
+      "fonction": "Limite de chauffe journalière",
+      "plage_reglage_ou_affichage": "-10... 10 °C",
+      "increment_reglage": "1 °C",
+      "reglage_base": "-2 °C",
+      "commentaire": "N’apparaît que si l’installation est composée de 2 circuits de chauffe (option kit 2 circuits). Cette fonction permet, en inter-saison, de déroger partiellement à la commutation automatique été/hiver. Si on augmente la valeur, la commutation sur le régime d’été est retardée. Si on diminue la valeur, la commutation sur le régime d’été est anticipée. Cette fonction n’est active qu’en régime automatique."
+    },
+    {
+      "identifiant": 1040,
+      "section": "Réglage du chauffage, circuit 2",
+      "niveau": "S",
+      "fonction": "Consigne de départ mini. (pour ventilo-convecteur)",
+      "plage_reglage_ou_affichage": "8... 70 °C",
+      "increment_reglage": "1 °C",
+      "reglage_base": "8 °C",
+      "commentaire": "N’apparaît que si l’installation est composée de 2 circuits de chauffe (option kit 2 circuits)."
+    },
+    {
+      "identifiant": 1041,
+      "section": "Réglage du chauffage, circuit 2",
+      "niveau": "S",
+      "fonction": "Consigne de départ max.",
+      "plage_reglage_ou_affichage": "8... 70 °C",
+      "increment_reglage": "1 °C",
+      "reglage_base": "55 °C",
+      "commentaire": "N’apparaît que si l’installation est composée de 2 circuits de chauffe (option kit 2 circuits). Plancher chauffant = 50 °C. Remarque importante : La limitation maximale n’est pas une fonction de sécurité telle que l’exige un chauffage par le sol."
+    },
+    {
+      "identifiant": 1050,
+      "section": "Réglage du chauffage, circuit 2",
+      "niveau": "S",
+      "fonction": "Influence de la température ambiante",
+      "plage_reglage_ou_affichage": "1 %... 100 %",
+      "increment_reglage": "1 %",
+      "reglage_base": "50 %",
+      "commentaire": "N’apparaît que si l’installation est composée de 2 circuits de chauffe (option kit 2 circuits). Si l’installation est équipée d’une sonde d’ambiance : cette fonction permet de choisir l’influence de la température ambiante sur la régulation. Si aucune valeur n’est entrée, la régulation se fait que sur la loi d’eau. Si le paramètre est fixé à 100%, la régulation ne se fait que sur la température ambiante."
+    },
+    {
+      "identifiant": 1080,
+      "section": "Réglage du chauffage, circuit 2",
+      "niveau": "S",
+      "fonction": "Abaissement accéléré",
+      "plage_reglage_ou_affichage": "Arrêt, Jusque consigne réduite, Jusque hors-gel",
+      "increment_reglage": null,
+      "reglage_base": "Jusque consigne réduite",
+      "commentaire": "N’apparaît que si l’installation est composée de 2 circuits de chauffe (option kit 2 circuits)."
+    },
+    {
+      "identifiant": 1090,
+      "section": "Réglage du chauffage, circuit 2",
+      "niveau": "S",
+      "fonction": "Optimisation maximum à l'enclenchement",
+      "plage_reglage_ou_affichage": "0... 360 min",
+      "increment_reglage": "10 min",
+      "reglage_base": "180 min",
+      "commentaire": "N’apparaît que si l’installation est composée de 2 circuits de chauffe (option kit 2 circuits)."
+    },
+    {
+      "identifiant": 1091,
+      "section": "Réglage du chauffage, circuit 2",
+      "niveau": "S",
+      "fonction": "Optimisation maximum à la coupure",
+      "plage_reglage_ou_affichage": "0... 360 min",
+      "increment_reglage": "10 min",
+      "reglage_base": "60 min",
+      "commentaire": "N’apparaît que si l’installation est composée de 2 circuits de chauffe (option kit 2 circuits)."
+    },
+    {
+      "identifiant": 1100,
+      "section": "Réglage du chauffage, circuit 2",
+      "niveau": "S",
+      "fonction": "Début augmentation régime réduit",
+      "plage_reglage_ou_affichage": "-30... 10 °C, --°C",
+      "increment_reglage": "1 °C",
+      "reglage_base": "--",
+      "commentaire": "N’apparaît que si l’installation est composée de 2 circuits de chauffe (option kit 2 circuits)."
+    },
+    {
+      "identifiant": 1101,
+      "section": "Réglage du chauffage, circuit 2",
+      "niveau": "S",
+      "fonction": "Fin augmentation régime réduit",
+      "plage_reglage_ou_affichage": "-30... 10 °C, --°C",
+      "increment_reglage": "1 °C",
+      "reglage_base": "-5 °C",
+      "commentaire": "N’apparaît que si l’installation est composée de 2 circuits de chauffe (option kit 2 circuits)."
+    },
+    {
+      "identifiant": 1130,
+      "section": "Réglage du chauffage, circuit 2",
+      "niveau": "S",
+      "fonction": "Surélévation vanne mélangeuse",
+      "plage_reglage_ou_affichage": "0... 50 °C",
+      "increment_reglage": "1 °C",
+      "reglage_base": "0 °C",
+      "commentaire": "N’apparaît que si l’installation est composée de 2 circuits de chauffe (option kit 2 circuits)."
+    },
+    {
+      "identifiant": 1134,
+      "section": "Réglage du chauffage, circuit 2",
+      "niveau": "S",
+      "fonction": "Temps course servomoteur",
+      "plage_reglage_ou_affichage": "30... 873 s",
+      "increment_reglage": "1 s",
+      "reglage_base": "240 s",
+      "commentaire": "N’apparaît que si l’installation est composée de 2 circuits de chauffe (option kit 2 circuits)."
+    },
+    {
+      "identifiant": 1150,
+      "section": "Réglage du chauffage, circuit 2",
+      "niveau": "I",
+      "fonction": "Séchage contrôlé de dalle",
+      "plage_reglage_ou_affichage": null,
+      "increment_reglage": null,
+      "reglage_base": "Arrêt",
+      "commentaire": "N’apparaît que si l’installation est composée de 2 circuits de chauffe (option kit 2 circuits). Arrêt = interruption anticipée du programme en cours, programme inactif. Autres choix : Chauffage fonctionnel ; Chauffage prêt à l’occupation ; Chauffage fonctionnel + chauffage prêt ; Chauffage prêt à l’occupation + chauffage fonctionnel. Manuel = le mode manuel permet de programmer son propre séchage de dalle. La fonction prend fin automatiquement au bout de 25 jours."
+    },
+    {
+      "identifiant": 1151,
+      "section": "Réglage du chauffage, circuit 2",
+      "niveau": "I",
+      "fonction": "Consigne manuelle de séchage de dalle (si ligne 1150 = Manuel)",
+      "plage_reglage_ou_affichage": "0... 95 °C",
+      "increment_reglage": "1 °C",
+      "reglage_base": "25 °C",
+      "commentaire": "N’apparaît que si l’installation est composée de 2 circuits de chauffe (option kit 2 circuits). Cette fonction permet de fixer la température de séchage de dalle. Cette température reste fixe. Le programme de séchage de dalle s’arrête automatiquement au bout de 25 jours de fonctionnement."
+    },
+    {
+      "identifiant": 1156,
+      "section": "Réglage du chauffage, circuit 2",
+      "niveau": "I",
+      "fonction": "Jour séchage actuel",
+      "plage_reglage_ou_affichage": "0... 32",
+      "increment_reglage": null,
+      "reglage_base": "0",
+      "commentaire": "N’apparaît que si l’installation est composée de 2 circuits de chauffe (option kit 2 circuits)."
+    },
+    {
+      "identifiant": 1157,
+      "section": "Réglage du chauffage, circuit 2",
+      "niveau": "I",
+      "fonction": "Jours de séchages terminés",
+      "plage_reglage_ou_affichage": "0... 32",
+      "increment_reglage": null,
+      "reglage_base": "0",
+      "commentaire": "N’apparaît que si l’installation est composée de 2 circuits de chauffe (option kit 2 circuits)."
+    },
+    {
+      "identifiant": 1200,
+      "section": "Réglage du chauffage, circuit 2",
+      "niveau": "S",
+      "fonction": "Commutation régime",
+      "plage_reglage_ou_affichage": "Aucun, Mode protection, Réduit, Confort, Automatique",
+      "increment_reglage": "1",
+      "reglage_base": "Mode protection",
+      "commentaire": "N’apparaît que si l’installation est composée de 2 circuits de chauffe (option kit 2 circuits). Mode de fonctionnement en fin de séchage de dalle."
+    },
+    {
+      "identifiant": 1610,
+      "section": "Réglage de l’ECS (eau chaude sanitaire)",
+      "niveau": "U",
+      "fonction": "Consigne température ECS confort",
+      "plage_reglage_ou_affichage": "Consigne réduit (ligne 1612)… 65 °C",
+      "increment_reglage": "1",
+      "reglage_base": "55 °C",
+      "commentaire": "Pour atteindre cette consigne, le système d’appoint électrique est sollicité."
+    },
+    {
+      "identifiant": 1612,
+      "section": "Réglage de l’ECS (eau chaude sanitaire)",
+      "niveau": "U",
+      "fonction": "Consigne température ECS réduit",
+      "plage_reglage_ou_affichage": "8 °C… Consigne confort (ligne 1610)",
+      "increment_reglage": "1",
+      "reglage_base": "40 °C",
+      "commentaire": null
+    },
+    {
+      "identifiant": 1620,
+      "section": "Réglage de l’ECS (eau chaude sanitaire)",
+      "niveau": "I",
+      "fonction": "Libération de la charge d’ECS",
+      "plage_reglage_ou_affichage": "24h/jour, Prog. horaires circ.chauf., Programme horaire 4/ECS, Tarif heures creuses (THC), Prog. horaire 4/ECS et THC",
+      "increment_reglage": null,
+      "reglage_base": "Programme horaire 4/ECS",
+      "commentaire": "24h/jour : La température d’ECS est maintenue en permanence à la consigne confort ECS. Prog. horaires circ.chauf. : La production d’ECS suit la programmation horaire de la température ambiante (avec 1 heure d’anticipation à l’enclenchement). Programme horaire 4/ECS : Le programme ECS est indépendant du programme du circuit de chauffage. Tarif heures creuses (THC)* : Le fonctionnement de l’appoint électrique n’est autorisé qu’en heures creuses. Prog. horaire 4/ECS et THC* : Le fonctionnement de l’appoint électrique est autorisé en période confort ou heures creuses. * Raccorder le contact « fournisseur d’énergie » sur l’entrée EX2. En cas de contrat jour/nuit, les appoints électriques du ballon d’ECS sont asservis à la tarification du fournisseur d’énergie. L’enclenchement de l’appoint électrique du ballon ECS n’est autorisé qu’en heures creuses."
+    },
+    {
+      "identifiant": 1640,
+      "section": "Réglage de l’ECS (eau chaude sanitaire)",
+      "niveau": "I",
+      "fonction": "Fonction anti-légionelles",
+      "plage_reglage_ou_affichage": "Arrêt, Périodique (suivant le réglage de la ligne 1641), Jour de semaine fixe (suivant le réglage de la ligne 1642)",
+      "increment_reglage": null,
+      "reglage_base": "Arrêt",
+      "commentaire": null
+    },
+    {
+      "identifiant": 1641,
+      "section": "Réglage de l’ECS (eau chaude sanitaire)",
+      "niveau": "S",
+      "fonction": "Périodicité du cycle anti-légionelles",
+      "plage_reglage_ou_affichage": "1 à 7",
+      "increment_reglage": "1 jour",
+      "reglage_base": "7",
+      "commentaire": null
+    },
+    {
+      "identifiant": 1642,
+      "section": "Réglage de l’ECS (eau chaude sanitaire)",
+      "niveau": "S",
+      "fonction": "Jour de fonctionnement du cycle anti-légionelles",
+      "plage_reglage_ou_affichage": "Lundi, Mardi,...",
+      "increment_reglage": null,
+      "reglage_base": "Dimanche",
+      "commentaire": null
+    },
+    {
+      "identifiant": 2056,
+      "section": "Piscine",
+      "niveau": "U",
+      "fonction": "Consigne chauffage générateur",
+      "plage_reglage_ou_affichage": "8... 35 °C",
+      "increment_reglage": null,
+      "reglage_base": "22 °C",
+      "commentaire": "N’apparaît qu’avec l’option kit piscine."
+    },
+    {
+      "identifiant": 2803,
+      "section": "Pompe à chaleur (PAC)",
+      "niveau": "S",
+      "fonction": "Arrêt temporisé pompe cond.",
+      "plage_reglage_ou_affichage": "8... 240 s",
+      "increment_reglage": "1 s",
+      "reglage_base": "240s",
+      "commentaire": null
+    },
+    {
+      "identifiant": 2843,
+      "section": "Pompe à chaleur (PAC)",
+      "niveau": "S",
+      "fonction": "Durée arrêt min. compr.",
+      "plage_reglage_ou_affichage": "0... 120 min",
+      "increment_reglage": "1 °C",
+      "reglage_base": "8 min",
+      "commentaire": null
+    },
+    {
+      "identifiant": 2844,
+      "section": "Pompe à chaleur (PAC)",
+      "niveau": "S",
+      "fonction": "Temp. maxi du fonctionnement thermodynamique",
+      "plage_reglage_ou_affichage": "8... 100 °C",
+      "increment_reglage": "1 °C",
+      "reglage_base": "75 °C",
+      "commentaire": null
+    },
+    {
+      "identifiant": 2862,
+      "section": "Pompe à chaleur (PAC)",
+      "niveau": "S",
+      "fonction": "Temps blocage allure 2",
+      "plage_reglage_ou_affichage": "0... 40 min",
+      "increment_reglage": "1 min",
+      "reglage_base": "5 min",
+      "commentaire": null
+    },
+    {
+      "identifiant": 2873,
+      "section": "Pompe à chaleur (PAC)",
+      "niveau": "S",
+      "fonction": "Temps marche modulation / compresseur",
+      "plage_reglage_ou_affichage": "10... 600 s",
+      "increment_reglage": "1 s",
+      "reglage_base": "240 s",
+      "commentaire": null
+    },
+    {
+      "identifiant": 2882,
+      "section": "Pompe à chaleur (PAC)",
+      "niveau": "S",
+      "fonction": "Intégrale libération appoints électriques",
+      "plage_reglage_ou_affichage": "0... 500 °Cmin",
+      "increment_reglage": "1 °Cmin",
+      "reglage_base": "100 °Cmin",
+      "commentaire": null
+    },
+    {
+      "identifiant": 2884,
+      "section": "Pompe à chaleur (PAC)",
+      "niveau": "S",
+      "fonction": "Libération électrique - départ sous température extérieure",
+      "plage_reglage_ou_affichage": "-30... 30 °C",
+      "increment_reglage": null,
+      "reglage_base": "2 °C",
+      "commentaire": null
+    },
+    {
+      "identifiant": 2886,
+      "section": "Pompe à chaleur (PAC)",
+      "niveau": "S",
+      "fonction": "Compens. déficit chaleur",
+      "plage_reglage_ou_affichage": "Arrêt, Marche, Seulement pour fct séchage",
+      "increment_reglage": null,
+      "reglage_base": "Arrêt",
+      "commentaire": null
+    },
+    {
+      "identifiant": 2916,
+      "section": "Pompe à chaleur (PAC)",
+      "niveau": "S",
+      "fonction": "Température maxi charge ECS PAC",
+      "plage_reglage_ou_affichage": "8... 80 °C",
+      "increment_reglage": null,
+      "reglage_base": "55 °C",
+      "commentaire": null
+    },
+    {
+      "identifiant": 2920,
+      "section": "Pompe à chaleur (PAC)",
+      "niveau": "S",
+      "fonction": "En cas de signal blocage EJP (EX1)",
+      "plage_reglage_ou_affichage": "Bloquée en attente, Libérée",
+      "increment_reglage": null,
+      "reglage_base": "Libérée",
+      "commentaire": "Libérée : PAC = Marche _ Appoint ECS = Arrêt _ 1er appoint PAC = Arrêt _ 2ème appoint PAC = Arrêt _ Chaudière = Marche; Bloquée en attente (Verrouillée) : PAC = Arrêt _ Appoint ECS = Arrêt _ 1er appoint PAC = Arrêt _ 2ème appoint PAC = Arrêt _ Chaudière = Marche."
+    },
+    {
+      "identifiant": 3700,
+      "section": "Générateur additionnel (Relève chaudière)",
+      "niveau": "S",
+      "fonction": "Libération sous T° ext (température extérieure)",
+      "plage_reglage_ou_affichage": "-50... 50 °C",
+      "increment_reglage": "1 °C",
+      "reglage_base": "2 °C",
+      "commentaire": null
+    },
+    {
+      "identifiant": 3701,
+      "section": "Générateur additionnel (Relève chaudière)",
+      "niveau": "S",
+      "fonction": "Libération au dessus T° ext",
+      "plage_reglage_ou_affichage": "-50... 50 °C",
+      "increment_reglage": "1 °C",
+      "reglage_base": "--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 3705,
+      "section": "Générateur additionnel (Relève chaudière)",
+      "niveau": "S",
+      "fonction": "Temporisation à l'arrêt",
+      "plage_reglage_ou_affichage": "0... 120 min",
+      "increment_reglage": "1 min",
+      "reglage_base": "20 min",
+      "commentaire": null
+    },
+    {
+      "identifiant": 3720,
+      "section": "Générateur additionnel (Relève chaudière)",
+      "niveau": "S",
+      "fonction": "Intégrale de commutation relève chaudière",
+      "plage_reglage_ou_affichage": "0... 500 °Cmin",
+      "increment_reglage": "1 °Cmin",
+      "reglage_base": "100 °Cmin",
+      "commentaire": null
+    },
+    {
+      "identifiant": 3723,
+      "section": "Générateur additionnel (Relève chaudière)",
+      "niveau": "S",
+      "fonction": "Temps blocage générateur",
+      "plage_reglage_ou_affichage": "1... 120 min",
+      "increment_reglage": "1 min",
+      "reglage_base": "30 min",
+      "commentaire": null
+    },
+    {
+      "identifiant": 5024,
+      "section": "Ballon ECS",
+      "niveau": "S",
+      "fonction": "Différentiel de commutation",
+      "plage_reglage_ou_affichage": "0... 20 °C",
+      "increment_reglage": "1 °C",
+      "reglage_base": "7 °C",
+      "commentaire": null
+    },
+    {
+      "identifiant": 5030,
+      "section": "Ballon ECS",
+      "niveau": "S",
+      "fonction": "Limitation durée de charge",
+      "plage_reglage_ou_affichage": "10... 600 min",
+      "increment_reglage": "10 min",
+      "reglage_base": "90 min",
+      "commentaire": null
+    },
+    {
+      "identifiant": 5055,
+      "section": "Ballon ECS",
+      "niveau": "S",
+      "fonction": "Temp. refroidissement adiabatique ballon ECS",
+      "plage_reglage_ou_affichage": "10... 95 °C",
+      "increment_reglage": "1 °C",
+      "reglage_base": "65 °C",
+      "commentaire": null
+    },
+    {
+      "identifiant": 5057,
+      "section": "Ballon ECS",
+      "niveau": "S",
+      "fonction": "Refroidissem. adiabat. ballon ECS Collecteur",
+      "plage_reglage_ou_affichage": "Arrêt, Été, Toujours",
+      "increment_reglage": null,
+      "reglage_base": "Eté",
+      "commentaire": null
+    },
+    {
+      "identifiant": 5061,
+      "section": "Ballon ECS",
+      "niveau": "S",
+      "fonction": "Libération résistance électrique",
+      "plage_reglage_ou_affichage": "24h/jour, Libération ECS, Programme horaire 4/ECS",
+      "increment_reglage": null,
+      "reglage_base": "Libération ECS",
+      "commentaire": null
+    },
+    {
+      "identifiant": 5093,
+      "section": "Ballon ECS",
+      "niveau": "S",
+      "fonction": "Fonction non utilisée",
+      "plage_reglage_ou_affichage": null,
+      "increment_reglage": null,
+      "reglage_base": null,
+      "commentaire": null
+    },
+    {
+      "identifiant": 5700,
+      "section": "Configuration d’installation",
+      "niveau": "I",
+      "fonction": "Préréglage",
+      "plage_reglage_ou_affichage": "1,2,3,... 9",
+      "increment_reglage": "1",
+      "reglage_base": "1",
+      "commentaire": "Cette commande permet de choisir l’une des 4 configurations d’installation pré-sélectionnées. Préréglage 1 : 1 circuit de chauffe avec ou sans appoint électrique. Préréglage 2 : 2 circuits de chauffe avec ou sans appoint électrique. Préréglage 3 : Relève chaudière, 1 circuit de chauffe. Préréglage 4 : Relève chaudière, 2 circuits de chauffe. Préréglage 5 et + : non utilisé."
+    },
+    {
+      "identifiant": 5710,
+      "section": "Configuration d’installation",
+      "niveau": "S",
+      "fonction": "Circuit de chauffage 1",
+      "plage_reglage_ou_affichage": "Arrêt, Marche",
+      "increment_reglage": null,
+      "reglage_base": "Marche",
+      "commentaire": null
+    },
+    {
+      "identifiant": 5711,
+      "section": "Configuration d’installation",
+      "niveau": "S",
+      "fonction": "Circuit rafraîchissement 1",
+      "plage_reglage_ou_affichage": "Arrêt, Système 4 tubes, Système à 2 tubes",
+      "increment_reglage": null,
+      "reglage_base": "Arrêt",
+      "commentaire": null
+    },
+    {
+      "identifiant": 5715,
+      "section": "Configuration d’installation",
+      "niveau": "S",
+      "fonction": "Circuit de chauffage 2",
+      "plage_reglage_ou_affichage": "Arrêt, Marche",
+      "increment_reglage": null,
+      "reglage_base": "Marche",
+      "commentaire": null
+    },
+    {
+      "identifiant": 5731,
+      "section": "Configuration d’installation",
+      "niveau": "S",
+      "fonction": "Organe de réglage d'ECS Q3",
+      "plage_reglage_ou_affichage": "Aucune demande de charge, Pompe de charge, Vanne directionnelle",
+      "increment_reglage": null,
+      "reglage_base": "Vanne directionnelle",
+      "commentaire": null
+    },
+    {
+      "identifiant": 5806,
+      "section": "Configuration d’installation",
+      "niveau": "I",
+      "fonction": "Type résistance électrique départ",
+      "plage_reglage_ou_affichage": "1 : 3 allures, 2 : 2 allures exclusif, 3 : 2 allures en appoint, 4 : UX modulant",
+      "increment_reglage": null,
+      "reglage_base": "3 : 2 allures en appoint",
+      "commentaire": null
+    },
+    {
+      "identifiant": 5981,
+      "section": "Configuration d’installation",
+      "niveau": "S",
+      "fonction": "Sens d'action entrée EX1",
+      "plage_reglage_ou_affichage": "Contact de repos, Contact de travail",
+      "increment_reglage": null,
+      "reglage_base": "Contact de travail",
+      "commentaire": null
+    },
+    {
+      "identifiant": 5983,
+      "section": "Configuration d’installation",
+      "niveau": "S",
+      "fonction": "Sens d'action entrée EX2",
+      "plage_reglage_ou_affichage": "Contact de repos, Contact de travail",
+      "increment_reglage": null,
+      "reglage_base": "Contact de repos",
+      "commentaire": null
+    },
+    {
+      "identifiant": 5985,
+      "section": "Configuration d’installation",
+      "niveau": "S",
+      "fonction": "Sens d'action entrée EX3",
+      "plage_reglage_ou_affichage": "Contact de repos, Contact de travail",
+      "increment_reglage": null,
+      "reglage_base": "Contact de travail",
+      "commentaire": null
+    },
+    {
+      "identifiant": 6098,
+      "section": "Configuration d’installation",
+      "niveau": "S",
+      "fonction": "Fonction non utilisée",
+      "plage_reglage_ou_affichage": null,
+      "increment_reglage": null,
+      "reglage_base": null,
+      "commentaire": null
+    },
+    {
+      "identifiant": 6100,
+      "section": "Configuration d’installation",
+      "niveau": "S",
+      "fonction": "Correction sonde température extérieure",
+      "plage_reglage_ou_affichage": "-3... 3 °C",
+      "increment_reglage": "0,1 °C",
+      "reglage_base": "0 °C",
+      "commentaire": null
+    },
+    {
+      "identifiant": 6120,
+      "section": "Configuration d’installation",
+      "niveau": "S",
+      "fonction": "Hors-gel de l'installation",
+      "plage_reglage_ou_affichage": "Marche, Arrêt",
+      "increment_reglage": null,
+      "reglage_base": "Marche",
+      "commentaire": null
+    },
+    {
+      "identifiant": 6205,
+      "section": "Configuration d’installation",
+      "niveau": "S",
+      "fonction": "Réinitialiser paramètres",
+      "plage_reglage_ou_affichage": "Non, Oui",
+      "increment_reglage": null,
+      "reglage_base": "Non",
+      "commentaire": null
+    },
+    {
+      "identifiant": 6220,
+      "section": "Configuration d’installation",
+      "niveau": "S",
+      "fonction": "Version du logiciel (RVS)",
+      "plage_reglage_ou_affichage": "0... 99",
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 6420,
+      "section": "Configuration d’installation",
+      "niveau": "S",
+      "fonction": "Fonction entrée H33 (= contact en X152)",
+      "plage_reglage_ou_affichage": "1... 56",
+      "increment_reglage": null,
+      "reglage_base": "1",
+      "commentaire": "(1) Commutation régime CC+ECS ; (2) Commutation régime CC ; (3) Commutation régime CC1 ; (4) Commutation régime CC2 ; (5) Commutation régime CCP ; (6) à (10) Fonctions non utilisées ; (11) Commutation chauffage piscine ; (12) à (56) Fonctions non utilisées."
+    },
+    {
+      "identifiant": 6421,
+      "section": "Configuration d’installation",
+      "niveau": "S",
+      "fonction": "Sens action contact H33",
+      "plage_reglage_ou_affichage": "Contact de repos, Contact de travail",
+      "increment_reglage": null,
+      "reglage_base": "Contact de travail",
+      "commentaire": null
+    },
+    {
+      "identifiant": 6600,
+      "section": "Réseau LPB",
+      "niveau": "S",
+      "fonction": "Fonction non utilisée",
+      "plage_reglage_ou_affichage": null,
+      "increment_reglage": null,
+      "reglage_base": null,
+      "commentaire": null
+    },
+    {
+      "identifiant": 6711,
+      "section": "Erreur",
+      "niveau": "U",
+      "fonction": "Ré-initialisation PAC",
+      "plage_reglage_ou_affichage": "Non, Oui",
+      "increment_reglage": null,
+      "reglage_base": "Non",
+      "commentaire": null
+    },
+    {
+      "identifiant": 6800,
+      "section": "Erreur",
+      "niveau": "S",
+      "fonction": "Historique 1",
+      "plage_reglage_ou_affichage": "Date, Heure, Code d'erreur",
+      "increment_reglage": null,
+      "reglage_base": null,
+      "commentaire": null
+    },
+    {
+      "identifiant": 6802,
+      "section": "Erreur",
+      "niveau": "S",
+      "fonction": "Historique 2",
+      "plage_reglage_ou_affichage": "Date, Heure, Code d'erreur",
+      "increment_reglage": null,
+      "reglage_base": null,
+      "commentaire": null
+    },
+    {
+      "identifiant": 6804,
+      "section": "Erreur",
+      "niveau": "S",
+      "fonction": "Historique 3",
+      "plage_reglage_ou_affichage": "Date, Heure, Code d'erreur",
+      "increment_reglage": null,
+      "reglage_base": null,
+      "commentaire": null
+    },
+    {
+      "identifiant": 6806,
+      "section": "Erreur",
+      "niveau": "S",
+      "fonction": "Historique 4",
+      "plage_reglage_ou_affichage": "Date, Heure, Code d'erreur",
+      "increment_reglage": null,
+      "reglage_base": null,
+      "commentaire": null
+    },
+    {
+      "identifiant": 6808,
+      "section": "Erreur",
+      "niveau": "S",
+      "fonction": "Historique 5",
+      "plage_reglage_ou_affichage": "Date, Heure, Code d'erreur",
+      "increment_reglage": null,
+      "reglage_base": null,
+      "commentaire": null
+    },
+    {
+      "identifiant": 6810,
+      "section": "Erreur",
+      "niveau": "S",
+      "fonction": "Historique 6",
+      "plage_reglage_ou_affichage": "Date, Heure, Code d'erreur",
+      "increment_reglage": null,
+      "reglage_base": null,
+      "commentaire": null
+    },
+    {
+      "identifiant": 6812,
+      "section": "Erreur",
+      "niveau": "S",
+      "fonction": "Historique 7",
+      "plage_reglage_ou_affichage": "Date, Heure, Code d'erreur",
+      "increment_reglage": null,
+      "reglage_base": null,
+      "commentaire": null
+    },
+    {
+      "identifiant": 6814,
+      "section": "Erreur",
+      "niveau": "S",
+      "fonction": "Historique 8",
+      "plage_reglage_ou_affichage": "Date, Heure, Code d'erreur",
+      "increment_reglage": null,
+      "reglage_base": null,
+      "commentaire": null
+    },
+    {
+      "identifiant": 6816,
+      "section": "Erreur",
+      "niveau": "S",
+      "fonction": "Historique 9",
+      "plage_reglage_ou_affichage": "Date, Heure, Code d'erreur",
+      "increment_reglage": null,
+      "reglage_base": null,
+      "commentaire": null
+    },
+    {
+      "identifiant": 6818,
+      "section": "Erreur",
+      "niveau": "S",
+      "fonction": "Historique 10",
+      "plage_reglage_ou_affichage": "Date, Heure, Code d'erreur",
+      "increment_reglage": null,
+      "reglage_base": null,
+      "commentaire": null
+    },
+    {
+      "identifiant": 7070,
+      "section": "Maintenance / Régime spécial",
+      "niveau": "S",
+      "fonction": "Intervalle temps pour la maintenance PAC",
+      "plage_reglage_ou_affichage": "0... 240",
+      "increment_reglage": "1 mois",
+      "reglage_base": "0",
+      "commentaire": null
+    },
+    {
+      "identifiant": 7071,
+      "section": "Maintenance / Régime spécial",
+      "niveau": "S",
+      "fonction": "Temps de fonctionnement PAC depuis la dernière maintenance",
+      "plage_reglage_ou_affichage": "0... 240",
+      "increment_reglage": "1 mois",
+      "reglage_base": "0",
+      "commentaire": "RAZ ? (remise à zéro ?) : Non, Oui."
+    },
+    {
+      "identifiant": 7073,
+      "section": "Maintenance / Régime spécial",
+      "niveau": "S",
+      "fonction": "Nombre moyen de démarrage du compresseur par heure de fonctionnement, depuis les 6 dernières semaines",
+      "plage_reglage_ou_affichage": "0... 12",
+      "increment_reglage": null,
+      "reglage_base": "0",
+      "commentaire": "RAZ ? (remise à zéro ?) : Non, Oui."
+    },
+    {
+      "identifiant": 7141,
+      "section": "Maintenance / Régime spécial",
+      "niveau": "U",
+      "fonction": "Régime de secours",
+      "plage_reglage_ou_affichage": "Arrêt, Marche",
+      "increment_reglage": null,
+      "reglage_base": "Arrêt",
+      "commentaire": "Arrêt : la PAC fonctionne normalement (avec les appoints si besoin). Marche : la PAC utilise le système d’appoint électrique ou la relève chaudière. Utiliser la position « Marche » uniquement en mode secours ou test car la facture d’énergie peut être onéreuse."
+    },
+    {
+      "identifiant": 7142,
+      "section": "Maintenance / Régime spécial",
+      "niveau": "S",
+      "fonction": "Type fonctionnement service de secours",
+      "plage_reglage_ou_affichage": "Manuel, Automatique",
+      "increment_reglage": null,
+      "reglage_base": "Manuel",
+      "commentaire": "Manuel : le régime de secours n’est pas activé lors d’un défaut (Régime de secours = Arrêt). Automatique : le régime de secours est activé lors d’un défaut (Régime de secours = Marche). En position « Automatique », la facture d’énergie peut être onéreuse si l’erreur n’est pas décelée et résolue."
+    },
+    {
+      "identifiant": 7150,
+      "section": "Maintenance / Régime spécial",
+      "niveau": "I",
+      "fonction": "Simulation température extérieure",
+      "plage_reglage_ou_affichage": "-50... 50 °C",
+      "increment_reglage": "0,5",
+      "reglage_base": "--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 7700,
+      "section": "Test des entrées / sorties",
+      "niveau": "I",
+      "fonction": "Test des relais",
+      "plage_reglage_ou_affichage": null,
+      "increment_reglage": null,
+      "reglage_base": "0",
+      "commentaire": "Ce test consiste à commander un à un les relais du régulateur et d’en vérifier les sorties. Il permet de contrôler que les relais fonctionnent et que le câblage est correct (pour cela, vérifier que chaque appareil est bien en fonctionnement sur l’installation). (0) Pas de test ; (1) Tout est à l’ARRET ; (2) Sortie relais QX1 : pompe chauffage (carte régul. principale) ; (3) Sortie relais QX2 : appoint élect. ou vanne direct. RLV ; (4) Sortie relais QX3 : contact RLV chaudière ; (5) Sortie relais QX4 : vanne direct. ECS ; (6) Sortie relais QX5 : appoint élect. ECS ; (7) Sortie relais QX6 ; (8) Sortie relais QX31 ; (9) Sortie relais QX32 ; (10) Sortie relais QX33 ; (11) Sortie relais QX34 ; (12) Sortie relais QX35 ; (13) Sortie relais QX21 module 1 ; (14) Sortie relais QX22 module 1 ; (15) Sortie relais QX23 module 1 ; (16) Sortie relais QX21 module 2 ; (17) Sortie relais QX22 module 2 ; (18) Sortie relais QX23 module 2 ; (19) non utilisé ; (20) non utilisé ; (21) non utilisé. L’afficheur indique le symbole « clé ». En appuyant sur la touche Info, on affiche « erreur 368 ». Attention : pendant la durée du test, le composant testé est sous tension électrique."
+    },
+    {
+      "identifiant": 7710,
+      "section": "Test des entrées / sorties",
+      "niveau": "I",
+      "fonction": "Test sortie UX1",
+      "plage_reglage_ou_affichage": "0... 100%",
+      "increment_reglage": "1",
+      "reglage_base": "--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 7712,
+      "section": "Test des entrées / sorties",
+      "niveau": "I",
+      "fonction": "Signal PWM UX1",
+      "plage_reglage_ou_affichage": "0... 100%",
+      "increment_reglage": "1",
+      "reglage_base": "0",
+      "commentaire": null
+    },
+    {
+      "identifiant": 7716,
+      "section": "Test des entrées / sorties",
+      "niveau": "I",
+      "fonction": "Test sortie UX2",
+      "plage_reglage_ou_affichage": "0... 100%",
+      "increment_reglage": "1",
+      "reglage_base": "--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 7719,
+      "section": "Test des entrées / sorties",
+      "niveau": "I",
+      "fonction": "Signal PWM UX2",
+      "plage_reglage_ou_affichage": "0... 100%",
+      "increment_reglage": "1",
+      "reglage_base": "0",
+      "commentaire": null
+    },
+    {
+      "identifiant": 7722,
+      "section": "Test des entrées / sorties",
+      "niveau": "I",
+      "fonction": "Régime refroidissement D2",
+      "plage_reglage_ou_affichage": "Arrêt, Marche",
+      "increment_reglage": null,
+      "reglage_base": "Arrêt",
+      "commentaire": null
+    },
+    {
+      "identifiant": 7723,
+      "section": "Test des entrées / sorties",
+      "niveau": "I",
+      "fonction": "Pompe à chaleur D3",
+      "plage_reglage_ou_affichage": "Arrêt, Marche",
+      "increment_reglage": null,
+      "reglage_base": "Arrêt",
+      "commentaire": null
+    },
+    {
+      "identifiant": 7724,
+      "section": "Test des entrées / sorties",
+      "niveau": "I",
+      "fonction": "Test sortie U4 (commande \"Inverter\")",
+      "plage_reglage_ou_affichage": "0... 100 %",
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 7725,
+      "section": "Test des entrées / sorties",
+      "niveau": "I",
+      "fonction": "Signal tension U4 (Ux3)",
+      "plage_reglage_ou_affichage": "0... 10 v",
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 7820,
+      "section": "Test des entrées / sorties",
+      "niveau": "I",
+      "fonction": "Température sonde BX1",
+      "plage_reglage_ou_affichage": "-28... 350 °C",
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 7821,
+      "section": "Test des entrées / sorties",
+      "niveau": "I",
+      "fonction": "Température sonde BX2",
+      "plage_reglage_ou_affichage": "-28... 350 °C",
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 7822,
+      "section": "Test des entrées / sorties",
+      "niveau": "I",
+      "fonction": "Température sonde BX3",
+      "plage_reglage_ou_affichage": "-28... 350 °C",
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 7823,
+      "section": "Test des entrées / sorties",
+      "niveau": "I",
+      "fonction": "Température sonde BX4",
+      "plage_reglage_ou_affichage": "-28... 350 °C",
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 7824,
+      "section": "Test des entrées / sorties",
+      "niveau": "I",
+      "fonction": "Température sonde BX5",
+      "plage_reglage_ou_affichage": "-28... 350 °C",
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 7825,
+      "section": "Test des entrées / sorties",
+      "niveau": "I",
+      "fonction": "Température sonde BX6",
+      "plage_reglage_ou_affichage": "-28... 350 °C",
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 7830,
+      "section": "Test des entrées / sorties",
+      "niveau": "I",
+      "fonction": "Température sonde BX21 module 1",
+      "plage_reglage_ou_affichage": "-28... 350 °C",
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 7832,
+      "section": "Test des entrées / sorties",
+      "niveau": "I",
+      "fonction": "Température sonde BX21 module 2",
+      "plage_reglage_ou_affichage": "-28... 350 °C",
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 7849,
+      "section": "Test des entrées / sorties",
+      "niveau": "I",
+      "fonction": "État contact H2, module 2",
+      "plage_reglage_ou_affichage": "Ouvert, Fermé",
+      "increment_reglage": null,
+      "reglage_base": "Ouvert",
+      "commentaire": null
+    },
+    {
+      "identifiant": 7911,
+      "section": "Test des entrées / sorties",
+      "niveau": "I",
+      "fonction": "Entrée EX1",
+      "plage_reglage_ou_affichage": "0, 230 V",
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 7912,
+      "section": "Test des entrées / sorties",
+      "niveau": "I",
+      "fonction": "Entrée EX2",
+      "plage_reglage_ou_affichage": "0, 230 V",
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 7913,
+      "section": "Test des entrées / sorties",
+      "niveau": "I",
+      "fonction": "Entrée EX3",
+      "plage_reglage_ou_affichage": "0, 230 V",
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 7973,
+      "section": "Test des entrées / sorties",
+      "niveau": "I",
+      "fonction": "Température sonde BX31",
+      "plage_reglage_ou_affichage": "-28... 350 °C",
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 7974,
+      "section": "Test des entrées / sorties",
+      "niveau": "I",
+      "fonction": "Température sonde BX32",
+      "plage_reglage_ou_affichage": "-28... 350 °C",
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 7975,
+      "section": "Test des entrées / sorties",
+      "niveau": "I",
+      "fonction": "Température sonde BX33",
+      "plage_reglage_ou_affichage": "-28... 350 °C",
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 7976,
+      "section": "Test des entrées / sorties",
+      "niveau": "I",
+      "fonction": "Température sonde BX34",
+      "plage_reglage_ou_affichage": "-28... 350 °C",
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 7977,
+      "section": "Test des entrées / sorties",
+      "niveau": "I",
+      "fonction": "Température sonde BX35",
+      "plage_reglage_ou_affichage": "-28... 350 °C",
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 7978,
+      "section": "Test des entrées / sorties",
+      "niveau": "I",
+      "fonction": "Température sonde BX36",
+      "plage_reglage_ou_affichage": "-28... 350 °C",
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 7996,
+      "section": "Test des entrées / sorties",
+      "niveau": "I",
+      "fonction": "État contact H33",
+      "plage_reglage_ou_affichage": "Ouvert, Fermé",
+      "increment_reglage": null,
+      "reglage_base": "Ouvert",
+      "commentaire": null
+    },
+    {
+      "identifiant": 8000,
+      "section": "État",
+      "niveau": "I",
+      "fonction": "État circuit chauffage 1",
+      "plage_reglage_ou_affichage": null,
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 8001,
+      "section": "État",
+      "niveau": "I",
+      "fonction": "État circuit chauffage 2",
+      "plage_reglage_ou_affichage": null,
+      "increment_reglage": null,
+      "reglage_base": null,
+      "commentaire": null
+    },
+    {
+      "identifiant": 8003,
+      "section": "État",
+      "niveau": "I",
+      "fonction": "État ECS",
+      "plage_reglage_ou_affichage": null,
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 8004,
+      "section": "État",
+      "niveau": "I",
+      "fonction": "Etat circuit refroidissement 1",
+      "plage_reglage_ou_affichage": null,
+      "increment_reglage": null,
+      "reglage_base": null,
+      "commentaire": null
+    },
+    {
+      "identifiant": 8006,
+      "section": "État",
+      "niveau": "I",
+      "fonction": "État PAC",
+      "plage_reglage_ou_affichage": null,
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 8007,
+      "section": "État",
+      "niveau": "I",
+      "fonction": "Fonction non utilisée",
+      "plage_reglage_ou_affichage": null,
+      "increment_reglage": null,
+      "reglage_base": null,
+      "commentaire": null
+    },
+    {
+      "identifiant": 8010,
+      "section": "État",
+      "niveau": "I",
+      "fonction": "Fonction non utilisée",
+      "plage_reglage_ou_affichage": null,
+      "increment_reglage": null,
+      "reglage_base": null,
+      "commentaire": null
+    },
+    {
+      "identifiant": 8011,
+      "section": "État",
+      "niveau": "I",
+      "fonction": "Etat piscine",
+      "plage_reglage_ou_affichage": null,
+      "increment_reglage": null,
+      "reglage_base": null,
+      "commentaire": null
+    },
+    {
+      "identifiant": 8022,
+      "section": "État",
+      "niveau": "I",
+      "fonction": "État générateur additionnel",
+      "plage_reglage_ou_affichage": null,
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 8402,
+      "section": "Diagnostic générateur",
+      "niveau": "I",
+      "fonction": "Résistance électrique 1 départ",
+      "plage_reglage_ou_affichage": "Arrêt, Marche",
+      "increment_reglage": null,
+      "reglage_base": "Arrêt",
+      "commentaire": null
+    },
+    {
+      "identifiant": 8403,
+      "section": "Diagnostic générateur",
+      "niveau": "I",
+      "fonction": "Résistance électrique 2 départ",
+      "plage_reglage_ou_affichage": "Arrêt, Marche",
+      "increment_reglage": null,
+      "reglage_base": "Arrêt",
+      "commentaire": null
+    },
+    {
+      "identifiant": 8406,
+      "section": "Diagnostic générateur",
+      "niveau": "I",
+      "fonction": "Pompe de condenseur",
+      "plage_reglage_ou_affichage": "Arrêt, Marche",
+      "increment_reglage": null,
+      "reglage_base": "Arrêt",
+      "commentaire": null
+    },
+    {
+      "identifiant": 8410,
+      "section": "Diagnostic générateur",
+      "niveau": "U",
+      "fonction": "Température retour PAC\nConsigne PAC (départ)",
+      "plage_reglage_ou_affichage": "0... 140 °C\n0... 140 °C",
+      "increment_reglage": null,
+      "reglage_base": "--\n--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 8412,
+      "section": "Diagnostic générateur",
+      "niveau": "U",
+      "fonction": "Température départ PAC\nConsigne PAC (départ)",
+      "plage_reglage_ou_affichage": "0... 140 °C\n0... 140 °C",
+      "increment_reglage": null,
+      "reglage_base": "--\n--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 8413,
+      "section": "Diagnostic générateur",
+      "niveau": "U",
+      "fonction": "Modulation du compresseur",
+      "plage_reglage_ou_affichage": "0... 100%",
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 8414,
+      "section": "Diagnostic générateur",
+      "niveau": "I",
+      "fonction": "Modulation résistance électrique",
+      "plage_reglage_ou_affichage": "0... 100%",
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 8425,
+      "section": "Diagnostic générateur",
+      "niveau": "S",
+      "fonction": "Écart température condensateur",
+      "plage_reglage_ou_affichage": "-50... 140 °C",
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 8454,
+      "section": "Diagnostic générateur",
+      "niveau": "S",
+      "fonction": "Durée verrouillage PAC.",
+      "plage_reglage_ou_affichage": "0... 2730 h",
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": "RAZ ? (remise à zéro ?) : Non, Oui."
+    },
+    {
+      "identifiant": 8455,
+      "section": "Diagnostic générateur",
+      "niveau": "S",
+      "fonction": "Compteur verrouillages PAC.",
+      "plage_reglage_ou_affichage": "0... 65535",
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": "RAZ ? (remise à zéro ?) : Non, Oui."
+    },
+    {
+      "identifiant": 8456,
+      "section": "Diagnostic générateur",
+      "niveau": "S",
+      "fonction": "Heures fonctionnement électrique départ.",
+      "plage_reglage_ou_affichage": "0... 2730 h",
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": "RAZ ? (remise à zéro ?) : Non, Oui."
+    },
+    {
+      "identifiant": 8457,
+      "section": "Diagnostic générateur",
+      "niveau": "S",
+      "fonction": "Compteur démarrages électriques départ.",
+      "plage_reglage_ou_affichage": "0... 65535",
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": "RAZ ? (remise à zéro ?) : Non, Oui."
+    },
+    {
+      "identifiant": 8499,
+      "section": "Diagnostic générateur",
+      "niveau": "S",
+      "fonction": "Fonction non utilisée",
+      "plage_reglage_ou_affichage": null,
+      "increment_reglage": null,
+      "reglage_base": null,
+      "commentaire": null
+    },
+    {
+      "identifiant": 8505,
+      "section": "Diagnostic générateur",
+      "niveau": "S",
+      "fonction": "Fonction non utilisée",
+      "plage_reglage_ou_affichage": null,
+      "increment_reglage": null,
+      "reglage_base": null,
+      "commentaire": null
+    },
+    {
+      "identifiant": 8510,
+      "section": "Diagnostic générateur",
+      "niveau": "S",
+      "fonction": "Fonction non utilisée",
+      "plage_reglage_ou_affichage": null,
+      "increment_reglage": null,
+      "reglage_base": null,
+      "commentaire": null
+    },
+    {
+      "identifiant": 8511,
+      "section": "Diagnostic générateur",
+      "niveau": "S",
+      "fonction": "Fonction non utilisée",
+      "plage_reglage_ou_affichage": null,
+      "increment_reglage": null,
+      "reglage_base": null,
+      "commentaire": null
+    },
+    {
+      "identifiant": 8512,
+      "section": "Diagnostic générateur",
+      "niveau": "S",
+      "fonction": "Fonction non utilisée",
+      "plage_reglage_ou_affichage": null,
+      "increment_reglage": null,
+      "reglage_base": null,
+      "commentaire": null
+    },
+    {
+      "identifiant": 8513,
+      "section": "Diagnostic générateur",
+      "niveau": "S",
+      "fonction": "Fonction non utilisée",
+      "plage_reglage_ou_affichage": null,
+      "increment_reglage": null,
+      "reglage_base": null,
+      "commentaire": null
+    },
+    {
+      "identifiant": 8515,
+      "section": "Diagnostic générateur",
+      "niveau": "S",
+      "fonction": "Fonction non utilisée",
+      "plage_reglage_ou_affichage": null,
+      "increment_reglage": null,
+      "reglage_base": null,
+      "commentaire": null
+    },
+    {
+      "identifiant": 8700,
+      "section": "Diagnostic consommateur",
+      "niveau": "U",
+      "fonction": "Température extérieure",
+      "plage_reglage_ou_affichage": "-50... 50 °C",
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 8701,
+      "section": "Diagnostic consommateur",
+      "niveau": "U",
+      "fonction": "Température extérieure minimale.",
+      "plage_reglage_ou_affichage": "-50... 50 °C",
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": "RAZ ? (remise à zéro ?) : Non, Oui."
+    },
+    {
+      "identifiant": 8702,
+      "section": "Diagnostic consommateur",
+      "niveau": "U",
+      "fonction": "Température extérieure maximale.",
+      "plage_reglage_ou_affichage": "-50... 50 °C",
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": "RAZ ? (remise à zéro ?) : Non, Oui."
+    },
+    {
+      "identifiant": 8703,
+      "section": "Diagnostic consommateur",
+      "niveau": "I",
+      "fonction": "Température extérieure atténuée.",
+      "plage_reglage_ou_affichage": "-50... 50 °C",
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": "RAZ ? (remise à zéro ?) : Non, Oui. C’est la moyenne de la température extérieure sur une période de 24 h. Cette valeur est utilisée pour la commutation automatique été / hiver (ligne 730)."
+    },
+    {
+      "identifiant": 8704,
+      "section": "Diagnostic consommateur",
+      "niveau": "I",
+      "fonction": "Température extérieure mélangée",
+      "plage_reglage_ou_affichage": "-50... 50 °C",
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": "La température extérieure mélangée est une combinaison de la température extérieure actuelle et de la « température extérieure moyenne » calculée par le régulateur. Cette valeur est utilisée pour le calcul de la température de départ."
+    },
+    {
+      "identifiant": 8730,
+      "section": "Diagnostic consommateur",
+      "niveau": "I",
+      "fonction": "Circulateur CC1",
+      "plage_reglage_ou_affichage": "Arrêt, Marche",
+      "increment_reglage": null,
+      "reglage_base": "Arrêt",
+      "commentaire": null
+    },
+    {
+      "identifiant": 8731,
+      "section": "Diagnostic consommateur",
+      "niveau": "I",
+      "fonction": "Vanne mélangeuse CC1 ouverte",
+      "plage_reglage_ou_affichage": "Arrêt, Marche",
+      "increment_reglage": null,
+      "reglage_base": "Arrêt",
+      "commentaire": null
+    },
+    {
+      "identifiant": 8732,
+      "section": "Diagnostic consommateur",
+      "niveau": "I",
+      "fonction": "Vanne mélangeuse CC1 fermée",
+      "plage_reglage_ou_affichage": "Arrêt, Marche",
+      "increment_reglage": null,
+      "reglage_base": "Arrêt",
+      "commentaire": null
+    },
+    {
+      "identifiant": 8740,
+      "section": "Diagnostic consommateur",
+      "niveau": "U",
+      "fonction": "Température ambiante 1\nConsigne de température d'ambiance 1",
+      "plage_reglage_ou_affichage": "0... 50 °C\n4... 35 °C",
+      "increment_reglage": null,
+      "reglage_base": "--\n20 °C",
+      "commentaire": null
+    },
+    {
+      "identifiant": 8743,
+      "section": "Diagnostic consommateur",
+      "niveau": "U",
+      "fonction": "Température de départ 1\nConsigne de température de départ 1",
+      "plage_reglage_ou_affichage": "0... 140 °C\n0... 140 °C",
+      "increment_reglage": null,
+      "reglage_base": "--\n--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 8756,
+      "section": "Diagnostic consommateur",
+      "niveau": "U",
+      "fonction": "Température départ refroidissement 1\nConsigne de température refroidissement 1",
+      "plage_reglage_ou_affichage": "0... 140 °C\n0... 140 °C",
+      "increment_reglage": null,
+      "reglage_base": "--\n--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 8760,
+      "section": "Diagnostic consommateur",
+      "niveau": "I",
+      "fonction": "Pompe CC2",
+      "plage_reglage_ou_affichage": "Arrêt, Marche",
+      "increment_reglage": null,
+      "reglage_base": "Arrêt",
+      "commentaire": null
+    },
+    {
+      "identifiant": 8770,
+      "section": "Diagnostic consommateur",
+      "niveau": "I",
+      "fonction": "Température ambiante 2\nConsigne de température d'ambiance 2",
+      "plage_reglage_ou_affichage": "0... 50 °C\n4... 35 °C",
+      "increment_reglage": null,
+      "reglage_base": "--\n20 °C",
+      "commentaire": null
+    },
+    {
+      "identifiant": 8773,
+      "section": "Diagnostic consommateur",
+      "niveau": "U",
+      "fonction": "Température de départ 2\nConsigne de température de départ 2",
+      "plage_reglage_ou_affichage": "0... 140 °C\n0... 140 °C",
+      "increment_reglage": null,
+      "reglage_base": "--\n--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 8820,
+      "section": "Diagnostic consommateur",
+      "niveau": "I",
+      "fonction": "Circulateur ECS",
+      "plage_reglage_ou_affichage": "Arrêt, Marche",
+      "increment_reglage": null,
+      "reglage_base": "Arrêt",
+      "commentaire": null
+    },
+    {
+      "identifiant": 8821,
+      "section": "Diagnostic consommateur",
+      "niveau": "I",
+      "fonction": "Résistance électrique ECS",
+      "plage_reglage_ou_affichage": "Arrêt, Marche",
+      "increment_reglage": null,
+      "reglage_base": "Arrêt",
+      "commentaire": null
+    },
+    {
+      "identifiant": 8830,
+      "section": "Diagnostic consommateur",
+      "niveau": "U",
+      "fonction": "Température ECS\nConsigne de température ECS",
+      "plage_reglage_ou_affichage": "0... 140 °C\n5... 62 °C",
+      "increment_reglage": null,
+      "reglage_base": "--\n50 °C",
+      "commentaire": null
+    },
+    {
+      "identifiant": 8840,
+      "section": "Diagnostic consommateur",
+      "niveau": "S",
+      "fonction": "Heures fonctionnement pompe ECS",
+      "plage_reglage_ou_affichage": "0... 2730 h",
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": "RAZ ? (remise à zéro ?) : Non, Oui."
+    },
+    {
+      "identifiant": 8841,
+      "section": "Diagnostic consommateur",
+      "niveau": "S",
+      "fonction": "Compteur démarrages pompe ECS",
+      "plage_reglage_ou_affichage": "0... 199999",
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": "RAZ ? (remise à zéro ?) : Non, Oui."
+    },
+    {
+      "identifiant": 8842,
+      "section": "Diagnostic consommateur",
+      "niveau": "S",
+      "fonction": "Heures fonctionnement électrique ECS",
+      "plage_reglage_ou_affichage": "0... 2730 h",
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": "RAZ ? (remise à zéro ?) : Non, Oui."
+    },
+    {
+      "identifiant": 8843,
+      "section": "Diagnostic consommateur",
+      "niveau": "S",
+      "fonction": "Compteur démarrages électrique ECS",
+      "plage_reglage_ou_affichage": "0... 65535",
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": "RAZ ? (remise à zéro ?) : Non, Oui."
+    },
+    {
+      "identifiant": 8900,
+      "section": "Diagnostic consommateur",
+      "niveau": "U",
+      "fonction": "Température piscine\nConsigne piscine",
+      "plage_reglage_ou_affichage": "0... 140 °C\n8... 35 °C",
+      "increment_reglage": null,
+      "reglage_base": "--\n22 °C",
+      "commentaire": null
+    },
+    {
+      "identifiant": 8950,
+      "section": "Diagnostic consommateur",
+      "niveau": "I",
+      "fonction": "Température départ ligne\nConsigne de température départ ligne",
+      "plage_reglage_ou_affichage": "0... 140 °C\n0... 140 °C",
+      "increment_reglage": null,
+      "reglage_base": "--\n--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 8957,
+      "section": "Diagnostic consommateur",
+      "niveau": "I",
+      "fonction": "Consigne départ ligne, rafraîchissement",
+      "plage_reglage_ou_affichage": "0... 140 °C",
+      "increment_reglage": null,
+      "reglage_base": "--",
+      "commentaire": null
+    },
+    {
+      "identifiant": 8980,
+      "section": "Diagnostic consommateur",
+      "niveau": "I",
+      "fonction": "Fonction non utilisée",
+      "plage_reglage_ou_affichage": null,
+      "increment_reglage": null,
+      "reglage_base": null,
+      "commentaire": null
+    },
+    {
+      "identifiant": 8981,
+      "section": "Diagnostic consommateur",
+      "niveau": "I",
+      "fonction": "Fonction non utilisée",
+      "plage_reglage_ou_affichage": null,
+      "increment_reglage": null,
+      "reglage_base": null,
+      "commentaire": null
+    },
+    {
+      "identifiant": 9031,
+      "section": "Diagnostic consommateur",
+      "niveau": "I",
+      "fonction": "Sortie relais QX1",
+      "plage_reglage_ou_affichage": "Arrêt, Marche",
+      "increment_reglage": null,
+      "reglage_base": "Marche",
+      "commentaire": null
+    },
+    {
+      "identifiant": 9032,
+      "section": "Diagnostic consommateur",
+      "niveau": "I",
+      "fonction": "Sortie relais QX2",
+      "plage_reglage_ou_affichage": "Arrêt, Marche",
+      "increment_reglage": null,
+      "reglage_base": "Marche",
+      "commentaire": null
+    },
+    {
+      "identifiant": 9033,
+      "section": "Diagnostic consommateur",
+      "niveau": "I",
+      "fonction": "Sortie relais QX3",
+      "plage_reglage_ou_affichage": "Arrêt, Marche",
+      "increment_reglage": null,
+      "reglage_base": "Marche",
+      "commentaire": null
+    },
+    {
+      "identifiant": 9034,
+      "section": "Diagnostic consommateur",
+      "niveau": "I",
+      "fonction": "Sortie relais QX4",
+      "plage_reglage_ou_affichage": "Arrêt, Marche",
+      "increment_reglage": null,
+      "reglage_base": "Arrêt",
+      "commentaire": null
+    },
+    {
+      "identifiant": 9035,
+      "section": "Diagnostic consommateur",
+      "niveau": "I",
+      "fonction": "Sortie relais QX5",
+      "plage_reglage_ou_affichage": "Arrêt, Marche",
+      "increment_reglage": null,
+      "reglage_base": "Arrêt",
+      "commentaire": null
+    },
+    {
+      "identifiant": 9050,
+      "section": "Diagnostic consommateur",
+      "niveau": "I",
+      "fonction": "Sortie relais QX21 module 1",
+      "plage_reglage_ou_affichage": "Arrêt, Marche",
+      "increment_reglage": null,
+      "reglage_base": "Arrêt",
+      "commentaire": null
+    },
+    {
+      "identifiant": 9051,
+      "section": "Diagnostic consommateur",
+      "niveau": "I",
+      "fonction": "Sortie relais QX22 module 1",
+      "plage_reglage_ou_affichage": "Arrêt, Marche",
+      "increment_reglage": null,
+      "reglage_base": "Arrêt",
+      "commentaire": null
+    },
+    {
+      "identifiant": 9052,
+      "section": "Diagnostic consommateur",
+      "niveau": "I",
+      "fonction": "Sortie relais QX23 module 1",
+      "plage_reglage_ou_affichage": "Arrêt, Marche",
+      "increment_reglage": null,
+      "reglage_base": "Arrêt",
+      "commentaire": null
+    },
+    {
+      "identifiant": 9053,
+      "section": "Diagnostic consommateur",
+      "niveau": "I",
+      "fonction": "Sortie relais QX21 module 2",
+      "plage_reglage_ou_affichage": "Arrêt, Marche",
+      "increment_reglage": null,
+      "reglage_base": "Arrêt",
+      "commentaire": null
+    },
+    {
+      "identifiant": 9054,
+      "section": "Diagnostic consommateur",
+      "niveau": "I",
+      "fonction": "Sortie relais QX22 module 2",
+      "plage_reglage_ou_affichage": "Arrêt, Marche",
+      "increment_reglage": null,
+      "reglage_base": "Arrêt",
+      "commentaire": null
+    },
+    {
+      "identifiant": 9055,
+      "section": "Diagnostic consommateur",
+      "niveau": "I",
+      "fonction": "Sortie relais QX23 module 2",
+      "plage_reglage_ou_affichage": "Arrêt, Marche",
+      "increment_reglage": null,
+      "reglage_base": "Arrêt",
+      "commentaire": null
+    },
+    {
+      "identifiant": 9071,
+      "section": "Diagnostic consommateur",
+      "niveau": "I",
+      "fonction": "Sortie relais QX31",
+      "plage_reglage_ou_affichage": "Arrêt, Marche",
+      "increment_reglage": null,
+      "reglage_base": "Marche",
+      "commentaire": null
+    },
+    {
+      "identifiant": 9072,
+      "section": "Diagnostic consommateur",
+      "niveau": "I",
+      "fonction": "Sortie relais QX32",
+      "plage_reglage_ou_affichage": "Arrêt, Marche",
+      "increment_reglage": null,
+      "reglage_base": "Marche",
+      "commentaire": null
+    },
+    {
+      "identifiant": 9073,
+      "section": "Diagnostic consommateur",
+      "niveau": "I",
+      "fonction": "Sortie relais QX33",
+      "plage_reglage_ou_affichage": "Arrêt, Marche",
+      "increment_reglage": null,
+      "reglage_base": "Arrêt",
+      "commentaire": null
+    },
+    {
+      "identifiant": 9074,
+      "section": "Diagnostic consommateur",
+      "niveau": "I",
+      "fonction": "Sortie relais QX34",
+      "plage_reglage_ou_affichage": "Arrêt, Marche",
+      "increment_reglage": null,
+      "reglage_base": "Arrêt",
+      "commentaire": null
+    },
+    {
+      "identifiant": 9075,
+      "section": "Diagnostic consommateur",
+      "niveau": "I",
+      "fonction": "Sortie relais QX35",
+      "plage_reglage_ou_affichage": "Arrêt, Marche",
+      "increment_reglage": null,
+      "reglage_base": "Arrêt",
+      "commentaire": null
+    }
+  ]
+}

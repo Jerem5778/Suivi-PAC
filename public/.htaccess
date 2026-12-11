@@ -1,0 +1,32 @@
+# Configuration Apache pour le dossier public
+# Ce fichier permet de :
+# 1. Définir public/ comme racine web
+# 2. Bloquer l'accès au dossier private/
+# 3. Autoriser l'accès à app/ via des règles de réécriture
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    
+    # Bloquer l'accès direct au dossier private
+    RewriteRule ^private - [F,L]
+    
+    # Autoriser l'accès aux fichiers dans app/ via des URL propres
+    RewriteRule ^(app/.*)$ $1 [L]
+    
+    # Rediriger toutes les requêtes vers index.php si le fichier n'existe pas
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.*)$ index.php [QSA,L]
+</IfModule>
+
+# Bloquer l'accès au dossier private via FilesMatch
+<FilesMatch "^.*private.*$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Désactiver le listing des dossiers
+Options -Indexes
+
+# Définir le type MIME pour les fichiers PHP
+AddType application/x-httpd-php .php .html
