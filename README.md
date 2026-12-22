@@ -17,6 +17,13 @@ Guide complet pour installer l'application de zéro : [documentation/Installatio
 
 Aucun fichier à créer ni éditer à la main : à la première ouverture, un assistant teste chaque connexion et enregistre la configuration (boîte mail, base de données, webserver).
 
+### Versions compatibles
+
+- **WampServer** : 3.2.6 ou supérieure
+- **Apache** : 2.4.x (compatible également avec 2.2)
+- **PHP** : 7.4 ou supérieure (testé avec 8.3)
+- **MySQL** : 5.7 ou supérieure (testé avec 8.0)
+
 ## Matériel compatible
 
 - Pompe à chaleur Atlantic Alféa Extensa (ou toute PAC équipée d'une carte Siemens RVS21, chauffage sur un seul circuit)

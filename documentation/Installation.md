@@ -6,6 +6,17 @@ L'exemple est donné pour **Windows avec WampServer**. Sous Linux ou Mac, les m�
 
 ---
 
+## Versions compatibles
+
+L'application est compatible avec :
+
+- **WampServer** : version 3.2.6 ou supérieure
+- **Apache** : version 2.4.x (compatible également avec 2.2 via les directives de compatibilité)
+- **PHP** : version 7.4 ou supérieure (testé avec 8.3)
+- **MySQL** : version 5.7 ou supérieure (testé avec 8.0)
+
+---
+
 ## 1. Ce qu'il vous faut
 
 - Un PC sous Windows, avec 4 Go de RAM et 500 Mo d'espace disque libres
@@ -80,16 +91,13 @@ Sans Git : télécharger le ZIP du dépôt et décompresser son contenu dans `C:
            AllowOverride All
            Require all granted
        </Directory>
-
-       <Directory "C:/wamp64/www/PAC/private">
-           Require all denied
-       </Directory>
-
-       <Directory "C:/wamp64/www/PAC/documentation">
-           Require all denied
-       </Directory>
    </VirtualHost>
    ```
+   > **Note** : le blocage de l'accès aux dossiers `private/` et `documentation/`
+   > est géré par le fichier `.htaccess` à la racine du projet (règles de
+   > réécriture `[F]`). Aucune directive supplémentaire n'est nécessaire dans
+   > Apache. Les dossiers `app/code/Utils/` et `app/code/Variables/` sont
+   > également protégés par leurs propres `.htaccess`.
 3. Ouvrir `C:\Windows\System32\drivers\etc\hosts` en administrateur et ajouter la ligne :
    ```
    127.0.0.1   pac

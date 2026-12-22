@@ -1,0 +1,16 @@
+# Configuration Apache à la racine de l'application PAC
+# Bloque l'accès HTTP direct aux dossiers sensibles via des règles de réécriture.
+# Compatible Apache 2.2 et 2.4 (utilise le flag [F] qui retourne 403 Forbidden).
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Bloquer l'accès au dossier private (contient la configuration et les secrets)
+    RewriteRule ^private(/|$) - [F,L]
+
+    # Bloquer l'accès au dossier documentation
+    RewriteRule ^documentation(/|$) - [F,L]
+</IfModule>
+
+# Désactiver le listing des dossiers à la racine
+Options -Indexes

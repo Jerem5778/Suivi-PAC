@@ -10,8 +10,8 @@
  *  Fonctions disponibles :
  *  - ouvrirConnexionMySQL() : Ouvre une connexion à la base de données
  *  - fermerConnexionMySQL() : Ferme une connexion à la base de données
- *  - configurerUTF8() : Configure la connexion en UTF8
- *  - obtenirConnexionMySQL() : Ouvre une connexion et la configure en UTF8
+ *  - configurerUTF8() : Configure la connexion en UTF8MB4
+ *  - obtenirConnexionMySQL() : Ouvre une connexion et la configure en UTF8MB4
  *  - lireBornesDatesReleves() : Dates mini et maxi réellement présentes dans
  *    une table (bornes cohérentes avec la base)
  *  - executerRequete() : Exécute une requête SQL avec gestion d'erreur
@@ -74,18 +74,18 @@ function fermerConnexionMySQL($dbb): void
 }
 
 /**
- * Configure la connexion MySQL en UTF8.
+ * Configure la connexion MySQL en UTF8MB4.
  * 
  * @param mysqli $dbb La connexion MySQL
  * @return bool True si la configuration a réussi, false sinon
  */
 function configurerUTF8($dbb): bool
 {
-    return mysqli_set_charset($dbb, "utf8");
+    return mysqli_set_charset($dbb, "utf8mb4");
 }
 
 /**
- * Ouvre une connexion MySQL et la configure en UTF8.
+ * Ouvre une connexion MySQL et la configure en UTF8MB4.
  * En cas d'échec : affiche l'erreur et quitte, ou
  * lève une Exception si $lancerException est true — utilisé par les opérations
  * en flux d'événements, où un affichage polluerait le flux JSON.
@@ -135,8 +135,8 @@ function obtenirConnexionMySQL(bool $lancerException = false): mysqli
     // trace partagée pour tous les appelants (graphes, import, inventaire)
     journaliser('Connexion MySQL établie : hôte « ' . $host . ' », base « ' . $db . ' »', 'DEBUG');
 
-    if (!mysqli_set_charset($dbb, "utf8")) {
-        $message = 'Erreur lors du chargement du jeu de caractères utf8 : ' . mysqli_error($dbb);
+    if (!mysqli_set_charset($dbb, "utf8mb4")) {
+        $message = 'Erreur lors du chargement du jeu de caractères utf8mb4 : ' . mysqli_error($dbb);
         journaliser($message, 'ERREUR');
         if ($lancerException) {
             throw new Exception($message);
